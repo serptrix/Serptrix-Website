@@ -79,7 +79,7 @@ export const developmentWebCopy: Record<string, ServicePageCopy> = {
     "How a business site is delivered",
     [
       ["Agree the pages", "We keep the first release to the pages that explain the offer and capture an enquiry."],
-      ["Build", "You review the working site on your content, or on approved placeholder copy that is labelled."],
+      ["Build", "You review the working site using your approved page copy and assets."],
       ["Connect the enquiry", "We test the form path before launch."],
       ["Teach the edit", "Whoever updates the site gets a short handover."],
     ],

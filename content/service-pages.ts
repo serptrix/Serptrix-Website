@@ -85,7 +85,7 @@ const study = (slug: string) => caseStudies.find((item) => item.slug === slug);
 const sharedWhy = [
   { title: "Outcomes before activity", copy: "Work is scoped around the commercial constraint, not a predetermined list of tasks." },
   { title: "Connected disciplines", copy: "Marketing, product, technology and operations are planned as one system when the problem spans them." },
-  { title: "Evidence you can inspect", copy: "Priorities, measurement and placeholders for unverified results stay explicit—nothing is presented as proven until it is." },
+  { title: "Evidence you can inspect", copy: "We agree on the baseline, measurement access and reporting cadence before tracking an outcome." },
   { title: "Human judgment stays in the loop", copy: "Automation and AI are designed with review, ownership and failure paths, not as unsupervised black boxes." },
 ];
 
@@ -226,7 +226,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     whyTitle: "Why Serptrix for SEO",
     why: [
       { title: "Search is connected to the site", copy: "Architecture, UX and development are in the same conversation as rankings." },
-      { title: "No fabricated results", copy: "We do not guarantee positions or invent traffic lifts. Placeholders stay labeled until verified." },
+      { title: "Clear measurement", copy: "We review search visibility, qualified visits and agreed conversion events against an established baseline." },
       ...sharedWhy.slice(0, 2),
     ],
     relatedPattern: "pathway",

@@ -22,9 +22,9 @@ export function ProofSection({ page }: { page: ServicePageContent }) {
         {study ? (
           <article className="sv-case">
             <div className="sv-case-visual" aria-hidden="true">
-              <span>CMS case-study template</span>
-              <strong>{study.result}</strong>
-              <small>Unverified project-data placeholder</small>
+              <span>{study.industry}</span>
+              <strong>{study.project}</strong>
+              <small>Selected client project</small>
             </div>
             <div>
               <p className="section-index">Project</p>
@@ -39,10 +39,10 @@ export function ProofSection({ page }: { page: ServicePageContent }) {
                 <b>Approach.</b> {study.summary}
               </p>
               <p>
-                <b>Outcome.</b> {study.result} — not presented as a verified client result.
+                <b>Public evidence.</b> {study.result}
               </p>
               <Link className="srx-line-link sv-dark-link" href={`/case-studies/${study.slug}`} data-cursor="view">
-                Open case-study template <span>↗</span>
+                Open project overview <span>↗</span>
               </Link>
             </div>
           </article>

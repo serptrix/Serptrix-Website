@@ -276,7 +276,7 @@ export const designCopy: Record<string, ServicePageCopy> = {
     [
       ["Read the feed", "We look at what you publish and where it breaks the brand."],
       ["Name the types", "We agree a short list of post jobs, such as proof, offer, explain, announce."],
-      ["Design the templates", "You review them with real copy, not lorem ipsum."],
+      ["Design the templates", "You review each template with the approved page copy and brand assets."],
       ["Hand them over", "The people who post get the files and the few rules that matter."],
     ],
     "Social design in context",
