@@ -16,9 +16,8 @@ const options = [
 
 function matchesFilter(item: CaseStudy, filter: (typeof options)[number]) {
   if (filter === "All") return true;
-  if (filter === "B2B SaaS" || filter === "Ecommerce" || filter === "Professional Services") {
-    return item.industry === filter;
-  }
+  if (filter === "B2B SaaS" || filter === "Professional Services") return item.industry === filter;
+  if (filter === "Ecommerce") return /ecommerce/i.test(item.industry);
   if (filter === "Development") {
     return item.services.some((service) =>
       /Website Development|SaaS Development|Ecommerce Development/.test(service),
@@ -51,21 +50,29 @@ export function CaseLibrary({ items }: { items: CaseStudy[] }) {
       <div className="case-library" aria-live="polite">
         {shown.map((item, index) => (
           <article key={item.slug}>
-            <div className={`library-visual lv-${index}`} aria-label="Project visual placeholder">
-              <span>CMS VISUAL / {String(index + 1).padStart(2, "0")}</span>
-              <strong>{item.result.split(" ")[0]}</strong>
+            <div className={`library-visual lv-${index}`} aria-label={`${item.project} project identity`}>
+              {item.visualSlug || item.mobileVisualSlug ? (
+                <picture>
+                  {item.visualSlug && item.mobileVisualSlug && <source media="(max-width: 640px)" srcSet={`/project-shots/mobile/${item.mobileVisualSlug}.png`} />}
+                  <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.png`} alt={`${item.project} homepage hero`} loading="lazy" />
+                </picture>
+              ) : (
+                <strong className="client-wordmark">{item.project}</strong>
+              )}
+              <span>{item.industry}</span>
             </div>
             <div>
               <p>
-                {item.industry} / {item.status.toUpperCase()}
+                {item.industry} / CLIENT PROJECT
               </p>
               <h2>{item.project}</h2>
               <h3>{item.challenge}</h3>
               <p>{item.services.join(" · ")}</p>
-              <small>{item.result} — evidence pending</small>
+              <small>{item.result}</small>
               <Link href={`/case-studies/${item.slug}`}>
-                View case-study template <b>↗</b>
+                View project overview <b>↗</b>
               </Link>
+              <a href={`https://${item.domain}`} target="_blank" rel="noreferrer">Visit {item.domain} ↗</a>
             </div>
           </article>
         ))}

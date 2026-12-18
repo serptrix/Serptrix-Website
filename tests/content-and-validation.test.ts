@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import test from "node:test";
 import { NextRequest } from "next/server";
 import { POST } from "../app/api/contact/route";
@@ -31,13 +33,22 @@ test("service page registry is complete and internally consistent", () => {
 });
 
 test("all exported case studies pass the publication gate", () => {
-  assert.equal(caseStudies.length, 3);
+  assert.equal(caseStudies.length, 9);
   for (const study of caseStudies) assert.equal(validateCaseStudy(study), study);
+  assert.equal(new Set(caseStudies.map((study) => study.domain)).size, 9);
 });
 
-test("case-study gate rejects invalid placeholder and verified evidence", () => {
+test("case-study screenshot references resolve to captured assets", () => {
+  const publicDir = path.resolve(process.cwd(), "public");
+  for (const study of caseStudies) {
+    if (study.visualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "desktop", `${study.visualSlug}.png`)));
+    if (study.mobileVisualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "mobile", `${study.mobileVisualSlug}.png`)));
+  }
+});
+
+test("case-study gate rejects placeholder content and unverified results", () => {
   const base = caseStudies[0];
-  assert.throws(() => validateCaseStudy({ ...base, result: "42% improvement" }), /\[XX\]/);
+  assert.throws(() => validateCaseStudy({ ...base, result: "[XX] result" }), /without placeholder text/);
   assert.throws(
     () => validateCaseStudy({ ...base, status: "verified", result: "42% improvement" }),
     /complete, approved evidence/,
