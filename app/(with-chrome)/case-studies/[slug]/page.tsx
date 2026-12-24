@@ -95,17 +95,17 @@ export default async function CaseDetail({ params }: Props) {
           <header className="case-screenshot-heading">
             <p className="section-index">THE LIVE EXPERIENCE</p>
             <h2 id="case-screens-title">One website.<br /><span>Two screens.</span></h2>
-            <p>Homepage captures from {study.domain}, shown at desktop and mobile sizes.</p>
+            <p>{study.capturePage ?? "Homepage"} captures from {study.domain}, shown at desktop and mobile sizes.</p>
           </header>
           <div className="case-screenshot-pair">
             <figure className={`case-screenshot-desktop${study.visualSlug ? "" : " case-capture-pending"}`}>
               <figcaption><span>01</span><strong>Desktop</strong><small>1200 × {heights.desktop}</small></figcaption>
-              {study.visualSlug ? <ScreenFrame height={heights.desktop} src={`/project-shots/desktop/${study.visualSlug}.${captureFormat}`} alt={`${study.project} homepage on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
+              {study.visualSlug ? <ScreenFrame height={heights.desktop} src={`/project-shots/desktop/${study.visualSlug}.${captureFormat}`} alt={`${study.project} ${study.capturePage ?? "homepage"} on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
             </figure>
             {study.mobileVisualSlug ? (
               <figure className="case-screenshot-mobile">
                 <figcaption><span>02</span><strong>Mobile</strong><small>390 × {heights.mobile}</small></figcaption>
-                <ScreenFrame height={heights.mobile} src={`/project-shots/mobile/${study.mobileVisualSlug}.${captureFormat}`} alt={`${study.project} homepage on mobile`} domain={study.domain} mobile />
+                <ScreenFrame height={heights.mobile} src={`/project-shots/mobile/${study.mobileVisualSlug}.${captureFormat}`} alt={`${study.project} ${study.capturePage ?? "homepage"} on mobile`} domain={study.domain} mobile />
               </figure>
             ) : (
               <figure className="case-screenshot-mobile case-capture-pending">

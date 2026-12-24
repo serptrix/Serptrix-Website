@@ -53,7 +53,7 @@ export function CaseLibrary({ items }: { items: CaseStudy[] }) {
               {item.visualSlug || item.mobileVisualSlug ? (
                 <picture>
                   {item.visualSlug && item.mobileVisualSlug && <source media="(max-width: 640px)" srcSet={`/project-shots/mobile/${item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} />}
-                  <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} alt={`${item.project} homepage hero`} loading="lazy" />
+                  <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} alt={`${item.project} ${item.capturePage ?? "homepage hero"}`} loading="lazy" />
                 </picture>
               ) : (
                 <div className="library-brand"><img src={`/client-logos/${item.slug}.webp`} alt="" loading="lazy" /><strong>{item.project}</strong></div>

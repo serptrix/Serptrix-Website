@@ -11,6 +11,7 @@ const highlights: Record<string, string> = {
 
 const wordmarks = new Set([
   "cricket-never-stops", "razab", "shazo", "reza-nassab", "deansgate-hospital", "clnq",
+  "republic-austin", "simply-ride", "hanover-powersports", "americas-madison", "columbia-powersports", "texas-motor-sports", "guys-outdoor", "mccoy-motorsports", "horn-rapids-rv", "republic-new-braunfels", "americas-nashville", "mid-tenn-powersports",
   "auksales", "lewis-park", "sommet-recovery", "amny", "sr-towing",
 ]);
 

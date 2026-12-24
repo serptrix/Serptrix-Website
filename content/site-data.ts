@@ -39,7 +39,7 @@ export type CaseStudyEvidence = {
   attributionMethod: string;
   approved: boolean;
 };
-export type CaseStudy={slug:string;project:string;domain:string;visualSlug?:string;mobileVisualSlug?:string;captureFormat?:"webp";captureHeights?:{desktop:number;mobile:number};industry:string;challenge:string;services:string[];summary:string;result:string;status:"placeholder"|"verified";evidence?:CaseStudyEvidence;story?:{heading:string;body:string}[];};
+export type CaseStudy={slug:string;project:string;domain:string;visualSlug?:string;mobileVisualSlug?:string;captureFormat?:"webp";capturePage?:string;captureHeights?:{desktop:number;mobile:number};industry:string;challenge:string;services:string[];summary:string;result:string;status:"placeholder"|"verified";evidence?:CaseStudyEvidence;story?:{heading:string;body:string}[];};
 
 const websiteProjectServices = ["Website Design", "Graphic Design", "Website Development", "Website Optimization", "SEO"];
 const commerceProjectServices = [...websiteProjectServices, "Meta Ads & Marketing"];
@@ -542,6 +542,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "republic-austin",
+    visualSlug: "republic-austin",
+    mobileVisualSlug: "republic-austin",
+    captureFormat: "webp",
+    capturePage: "Pre-owned inventory",
+    captureHeights: { desktop: 960, mobile: 521 },
     project: "Republic Powersports Austin",
     domain: "www.republicpsaustin.com",
     industry: "Powersports retail",
@@ -673,6 +678,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "simply-ride",
+    visualSlug: "simply-ride",
+    mobileVisualSlug: "simply-ride",
+    captureFormat: "webp",
+    capturePage: "Used motorcycle inventory",
+    captureHeights: { desktop: 340, mobile: 408 },
     project: "Simply Ride",
     domain: "www.simplyrideusa.com",
     industry: "Motorcycle dealership",
@@ -773,6 +783,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "columbia-powersports",
+    visualSlug: "columbia-powersports",
+    mobileVisualSlug: "columbia-powersports",
+    captureFormat: "webp",
+    capturePage: "Featured inventory",
+    captureHeights: { desktop: 960, mobile: 693 },
     project: "Columbia Powersports Supercenter",
     domain: "www.columbiatnpowersports.com",
     industry: "Powersports retail",
@@ -848,6 +863,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "texas-motor-sports",
+    visualSlug: "texas-motor-sports",
+    mobileVisualSlug: "texas-motor-sports",
+    captureFormat: "webp",
+    capturePage: "Manufacturer models",
+    captureHeights: { desktop: 960, mobile: 809 },
     project: "Texas Motor Sports",
     domain: "www.texasmotorsports.com",
     industry: "Powersports dealership",
@@ -898,6 +918,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "guys-outdoor",
+    visualSlug: "guys-outdoor",
+    mobileVisualSlug: "guys-outdoor",
+    captureFormat: "webp",
+    capturePage: "Homepage and pre-owned inventory",
+    captureHeights: { desktop: 800, mobile: 797 },
     project: "Guy’s Outdoor",
     domain: "www.guysoutdoor.com",
     industry: "Outdoor equipment & marine",
@@ -1004,6 +1029,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "republic-new-braunfels",
+    visualSlug: "republic-new-braunfels",
+    mobileVisualSlug: "republic-new-braunfels",
+    captureFormat: "webp",
+    capturePage: "Service department",
+    captureHeights: { desktop: 800, mobile: 569 },
     project: "Republic Powersports New Braunfels",
     domain: "www.republicpsnewbraunfels.com",
     industry: "Powersports dealership",
@@ -1054,6 +1084,11 @@ const rawCaseStudies:CaseStudy[]=[
   },
   {
     slug: "mid-tenn-powersports",
+    visualSlug: "mid-tenn-powersports",
+    mobileVisualSlug: "mid-tenn-powersports",
+    captureFormat: "webp",
+    capturePage: "In-stock inventory",
+    captureHeights: { desktop: 960, mobile: 693 },
     project: "Mid Tenn Powersports",
     domain: "www.midtennpowersports.com",
     industry: "Powersports dealership",
