@@ -2,12 +2,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const sites = [
-  ['steelmart','https://steelmart.com.au/'],
   ['team-ecc','https://www.teamecc.com/'],
   ['fleurs-martello','https://fleursmartello.ca/'],
   ['robinson-powersports','https://www.robinsonpowersports.com/'],
-  ['bijoux-eclore','https://www.bijouxeclore.com/'],
-  ['clinique-cartier','https://cliniquedentairecartier.com/'],
   ['millat-sports','https://www.millatsports.com.pk/'],
   ['implementation-engineers','https://www.implementation.com/'],
   ['republic-powersports','https://www.republicpssanantonio.com/'],
