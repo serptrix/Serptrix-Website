@@ -39,11 +39,194 @@ export type CaseStudyEvidence = {
   attributionMethod: string;
   approved: boolean;
 };
-export type CaseStudy={slug:string;project:string;domain:string;visualSlug?:string;mobileVisualSlug?:string;industry:string;challenge:string;services:string[];summary:string;result:string;status:"placeholder"|"verified";evidence?:CaseStudyEvidence;};
+export type CaseStudy={slug:string;project:string;domain:string;visualSlug?:string;mobileVisualSlug?:string;captureFormat?:"webp";industry:string;challenge:string;services:string[];summary:string;result:string;status:"placeholder"|"verified";evidence?:CaseStudyEvidence;story?:{heading:string;body:string}[];};
+
+const websiteProjectServices = ["Website Design", "Graphic Design", "Website Development", "Website Optimization", "SEO"];
+const commerceProjectServices = [...websiteProjectServices, "Meta Ads & Marketing"];
 // Client names and service scope were supplied by Serptrix. These are narrative
 // project summaries, not quantified outcome claims; publish metrics only when
 // an approved source, baseline and attribution record are available.
 const rawCaseStudies:CaseStudy[]=[
+  {
+    slug: "cricket-never-stops",
+    project: "Cricket Never Stops",
+    domain: "cricketneverstops.com",
+    visualSlug: "cricket-never-stops",
+    mobileVisualSlug: "cricket-never-stops",
+    captureFormat: "webp",
+    industry: "Cricket equipment & ecommerce",
+    challenge: "Help cricketers find the right equipment for their game and move from comparing gear to ordering online.",
+    services: [...commerceProjectServices],
+    summary: "Cricket Never Stops sells bats, gloves, pads, shoes and kit bags online. The engagement combined storefront design, responsive development, optimization, SEO and Meta Ads.",
+    result: "The store gives players dedicated paths for bats, protective gear and bundles, with product pages that lead into the cart.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Design for how cricketers shop",
+        body: "We built the site's visual hierarchy around bats, protective gear and kit. Product imagery and graphics give players a quick way to tell categories apart and identify equipment worth a closer look.",
+      },
+      {
+        heading: "Build a responsive equipment store",
+        body: "We developed the storefront around collections, product pages and a cart, so browsing from a category to a specific piece of kit works on desktop and phone.",
+      },
+      {
+        heading: "Improve performance and search discovery",
+        body: "We worked on site optimization and SEO around the terms players use for specific gear, with clear category labels and paths between related products.",
+      },
+      {
+        heading: "Support ecommerce with Meta Ads",
+        body: "Meta Ads supported discovery of cricket gear and bundles. The campaign work connected product messaging to relevant storefront destinations.",
+      },
+    ],
+  },
+  {
+    slug: "razab",
+    project: "Razab",
+    domain: "razab.com",
+    visualSlug: "razab",
+    mobileVisualSlug: "razab",
+    captureFormat: "webp",
+    industry: "Kitchenware & ecommerce",
+    challenge: "Make it easier to choose glass storage containers based on what shoppers cook, pack and store.",
+    services: [...commerceProjectServices],
+    summary: "Razab's store brings together glass containers for weekly meal prep, work lunches, leftovers and batch cooking. Serptrix delivered website and graphic design, development, optimization, SEO and Meta Ads.",
+    result: "Customers can start with a kitchen need or browse all glass containers, then compare sets before ordering.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Design around everyday kitchen needs",
+        body: "We used product imagery and a shop-by-need structure to show what the containers are for. Shoppers can start with a use case such as meal prep, packing lunch or storing leftovers.",
+      },
+      {
+        heading: "Build the store for collection browsing",
+        body: "We developed a responsive storefront that connects use-case collections to product detail pages. This gives shoppers a consistent way to compare container sets and move toward checkout.",
+      },
+      {
+        heading: "Optimize for usability and search",
+        body: "We worked on storefront optimization and SEO around glass food storage and meal-prep topics, with collection names and page structure that reflect how shoppers describe their needs.",
+      },
+      {
+        heading: "Connect Meta Ads with the store",
+        body: "Meta Ads supported ecommerce marketing with use-case-led messages. The storefront gives each message a relevant collection or product page to send shoppers to.",
+      },
+    ],
+  },
+  {
+    slug: "shazo",
+    project: "Shazo",
+    domain: "shazo.com",
+    visualSlug: "shazo",
+    mobileVisualSlug: "shazo",
+    captureFormat: "webp",
+    industry: "Pantry storage & ecommerce",
+    challenge: "Help shoppers choose pantry and countertop containers for the ingredients and spaces they want to organize.",
+    services: [...commerceProjectServices],
+    summary: "Shazo's ecommerce engagement covered storefront and graphic design, responsive development, optimization, SEO and Meta Ads for its kitchen organization range.",
+    result: "The storefront gives shoppers distinct routes to pantry, countertop, dry-food and spice storage collections.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Make pantry collections easy to compare",
+        body: "We designed category paths around where containers go and what they hold. Product imagery supports quick comparisons between countertop storage, dry-food containers and spice storage.",
+      },
+      {
+        heading: "Build a responsive product journey",
+        body: "We developed the storefront so customers can move from collection navigation to sets, individual products and the cart on desktop and mobile.",
+      },
+      {
+        heading: "Improve collection discovery",
+        body: "Website optimization and SEO focused on a clear shopping hierarchy and search topics such as pantry containers, cereal containers and dry-food storage.",
+      },
+      {
+        heading: "Support product discovery with Meta Ads",
+        body: "We supported ecommerce marketing with Meta Ads connected to the store's organization and storage categories, giving shoppers relevant pages to explore after a click.",
+      },
+    ],
+  },
+  {
+    slug: "reza-nassab",
+    project: "Reza Nassab",
+    domain: "www.rezanassab.com",
+    visualSlug: "reza-nassab",
+    mobileVisualSlug: "reza-nassab",
+    captureFormat: "webp",
+    industry: "Specialist practice",
+    challenge: "Help prospective patients find the right procedure information and understand how to request a consultation.",
+    services: [...websiteProjectServices],
+    summary: "The engagement combined website and graphic design, responsive development, optimization and SEO for Reza Nassab's specialist practice website.",
+    result: "The live site organizes procedure information, practice details and galleries, with a visible appointment route.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Design the procedure research journey",
+        body: "We organized a wide procedure catalogue into recognizable groups and gave supporting practice information and galleries a clear place in the navigation.",
+      },
+      {
+        heading: "Build responsive procedure pages",
+        body: "We developed the site around reusable procedure layouts and responsive navigation so visitors can research a procedure and find the appointment route on a phone or desktop.",
+      },
+      {
+        heading: "Improve local and procedure discovery",
+        body: "We worked on website optimization and SEO around procedure-specific pages and practice locations, helping visitors land on information relevant to their search.",
+      },
+    ],
+  },
+  {
+    slug: "deansgate-hospital",
+    project: "Deansgate Hospital",
+    domain: "deansgatehospital.com",
+    visualSlug: "deansgate-hospital",
+    mobileVisualSlug: "deansgate-hospital",
+    captureFormat: "webp",
+    industry: "Private hospital",
+    challenge: "Make it easier to find a hospital service, specialist or point of contact across a broad range of care.",
+    services: [...websiteProjectServices],
+    summary: "Serptrix delivered website and graphic design, responsive development, optimization and SEO for Deansgate Hospital in Manchester.",
+    result: "The site brings treatment categories, specialist information, prices and hospital contact details into a central reference for prospective patients.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Design around how people find care",
+        body: "We grouped information into treatment categories and made key reference pages such as specialist details and prices easier to reach. We kept the hospital's Manchester contact details close to those routes.",
+      },
+      {
+        heading: "Build navigation for a deep content library",
+        body: "We developed responsive navigation and page layouts that support a wide range of procedures without losing the path back to service menus or hospital contact details.",
+      },
+      {
+        heading: "Improve service and location discovery",
+        body: "Website optimization and SEO work supported the relationship between broad service categories, individual procedure pages and the hospital's Manchester location.",
+      },
+    ],
+  },
+  {
+    slug: "clnq",
+    project: "CLNQ",
+    domain: "www.clnq.com",
+    visualSlug: "clnq",
+    mobileVisualSlug: "clnq",
+    captureFormat: "webp",
+    industry: "Medical and aesthetics clinic",
+    challenge: "Organize a broad range of clinic services so visitors can explore treatments and find a clear route to a consultation.",
+    services: [...websiteProjectServices],
+    summary: "The CLNQ website engagement combined design, responsive development, optimization and SEO across the clinic's medical, longevity, aesthetic and surgical service areas.",
+    result: "Visitors can browse by treatment category, find the Manchester or Cheshire clinic context and follow a consultation route.",
+    status: "placeholder",
+    story: [
+      {
+        heading: "Design clear routes into the clinic's services",
+        body: "We shaped the top-level navigation around CLNQ's medical, longevity, aesthetic and surgical categories. The design gives each area room for detail while keeping consultation access visible.",
+      },
+      {
+        heading: "Build a responsive treatment directory",
+        body: "We developed layouts that accommodate treatment information, location context and consultation links, with a navigation pattern that works across desktop and mobile.",
+      },
+      {
+        heading: "Support local search and treatment discovery",
+        body: "Website optimization and SEO covered treatment page structure and the clinic's Manchester and Cheshire location context, giving visitors clearer paths from a relevant search to service information.",
+      },
+    ],
+  },
   {slug:"steelmart-ecommerce",project:"Steelmart",domain:"steelmart.com.au",visualSlug:"steelmart",mobileVisualSlug:"steelmart",industry:"Steel supply & ecommerce",challenge:"Make a specialist steel catalogue easier to browse and buy online, while serving both trade customers and project based shoppers.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO","Meta Ads & Marketing"],summary:"A commerce experience for Steelmart’s broad steel and fabrication range. The work brought catalogue presentation, product discovery, responsive storefront development, performance improvements and search visibility together. Paid social supported ecommerce demand generation.",result:"Website, ecommerce and growth work delivered; no public performance figures supplied.",status:"placeholder"},
   {slug:"team-ecc-digital-presence",project:"Escondido Cycle Center",domain:"teamecc.com",industry:"Powersports dealership",challenge:"Help riders compare motorcycles, ATVs and watercraft, then connect them with the right inventory, service or parts team.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO"],summary:"A powersports dealership experience for Escondido Cycle Center, organized around its motorcycle, ATV and watercraft inventory, dealership information and ownership support. The project scope covered website and graphic design, responsive development, optimization and SEO.",result:"Website and search work delivered; no public performance figures supplied.",status:"placeholder"},
   {slug:"fleurs-martello-online-store",project:"Fleurs Martello",domain:"fleursmartello.ca",visualSlug:"fleurs-martello",industry:"Florist & ecommerce",challenge:"Present a visual floral range online and make browsing, seasonal discovery and purchase straightforward.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO","Meta Ads & Marketing"],summary:"A floral ecommerce experience shaped around imagery, product discovery and a simple route from inspiration to order. Design, storefront development, optimization and SEO were paired with Meta advertising and marketing to support online sales.",result:"Ecommerce and marketing work delivered; no public performance figures supplied.",status:"placeholder"},

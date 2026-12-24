@@ -28,7 +28,7 @@ function matchesFilter(item: CaseStudy, filter: (typeof options)[number]) {
   }
   if (filter === "Digital Marketing") {
     return item.services.some((service) =>
-      /SEO Optimization|Social Media Marketing|Performance Marketing/.test(service),
+      /SEO|Meta Ads|Social Media Marketing|Performance Marketing/.test(service),
     );
   }
   return false;
@@ -53,8 +53,8 @@ export function CaseLibrary({ items }: { items: CaseStudy[] }) {
             <div className={`library-visual lv-${index}`} aria-label={`${item.project} project identity`}>
               {item.visualSlug || item.mobileVisualSlug ? (
                 <picture>
-                  {item.visualSlug && item.mobileVisualSlug && <source media="(max-width: 640px)" srcSet={`/project-shots/mobile/${item.mobileVisualSlug}.png`} />}
-                  <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.png`} alt={`${item.project} homepage hero`} loading="lazy" />
+                  {item.visualSlug && item.mobileVisualSlug && <source media="(max-width: 640px)" srcSet={`/project-shots/mobile/${item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} />}
+                  <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} alt={`${item.project} homepage hero`} loading="lazy" />
                 </picture>
               ) : (
                 <strong className="client-wordmark">{item.project}</strong>

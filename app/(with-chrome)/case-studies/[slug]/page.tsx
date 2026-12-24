@@ -52,6 +52,7 @@ export default async function CaseDetail({ params }: Props) {
   if (!study) return <NotFoundView />;
   const next = caseStudies[(caseStudies.indexOf(study) + 1) % caseStudies.length];
   const ecommerce = study.services.includes("Meta Ads & Marketing");
+  const captureFormat = study.captureFormat ?? "png";
 
   return (
     <>
@@ -96,12 +97,12 @@ export default async function CaseDetail({ params }: Props) {
           <div className="case-screenshot-pair">
             <figure className={`case-screenshot-desktop${study.visualSlug ? "" : " case-capture-pending"}`}>
               <figcaption><span>01</span><strong>Desktop</strong><small>1200 × 800</small></figcaption>
-              {study.visualSlug ? <ScreenFrame src={`/project-shots/desktop/${study.visualSlug}.png`} alt={`${study.project} homepage on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
+              {study.visualSlug ? <ScreenFrame src={`/project-shots/desktop/${study.visualSlug}.${captureFormat}`} alt={`${study.project} homepage on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
             </figure>
             {study.mobileVisualSlug ? (
               <figure className="case-screenshot-mobile">
                 <figcaption><span>02</span><strong>Mobile</strong><small>390 × 800</small></figcaption>
-                <ScreenFrame src={`/project-shots/mobile/${study.mobileVisualSlug}.png`} alt={`${study.project} homepage on mobile`} domain={study.domain} mobile />
+                <ScreenFrame src={`/project-shots/mobile/${study.mobileVisualSlug}.${captureFormat}`} alt={`${study.project} homepage on mobile`} domain={study.domain} mobile />
               </figure>
             ) : (
               <figure className="case-screenshot-mobile case-capture-pending">
@@ -129,9 +130,18 @@ export default async function CaseDetail({ params }: Props) {
       <section className="case-narrative case-story-redesign dark-section">
         <div className="shell">
           <header><p className="section-index">THE WORK</p><h2>From first impression<br /><span>to next step.</span></h2></header>
-          <article><span>01</span><div><h3>Shape the experience</h3><p>We planned the visual system and page structure around the decisions this business needs customers to make. Website design and graphic design establish a consistent presentation across the journey.</p></div></article>
-          <article><span>02</span><div><h3>Build for real use</h3><p>The design was developed into a responsive website, with content hierarchy, navigation and calls to action considered across desktop and mobile screen sizes.</p></div></article>
-          <article><span>03</span><div><h3>Improve discovery and performance</h3><p>Website optimization and SEO strengthen the experience and its search foundations. {ecommerce ? "Meta advertising and marketing support product discovery and ecommerce campaigns." : "Search work helps relevant customers discover the business and reach the right service information."}</p></div></article>
+          {study.story ? study.story.map(({ heading, body }, index) => (
+            <article key={heading}>
+              <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+              <div><h3>{heading}</h3><p>{body}</p></div>
+            </article>
+          )) : (
+            <>
+              <article><span>01</span><div><h3>Shape the experience</h3><p>We planned the visual system and page structure around the decisions this business needs customers to make. Website design and graphic design establish a consistent presentation across the journey.</p></div></article>
+              <article><span>02</span><div><h3>Build for real use</h3><p>The design was developed into a responsive website, with content hierarchy, navigation and calls to action considered across desktop and mobile screen sizes.</p></div></article>
+              <article><span>03</span><div><h3>Improve discovery and performance</h3><p>Website optimization and SEO strengthen the experience and its search foundations. {ecommerce ? "Meta advertising and marketing support product discovery and ecommerce campaigns." : "Search work helps relevant customers discover the business and reach the right service information."}</p></div></article>
+            </>
+          )}
         </div>
       </section>
 
@@ -142,6 +152,16 @@ export default async function CaseDetail({ params }: Props) {
         </div>
         <p className="case-evidence-note">We do not publish performance figures without client-approved analytics and attribution.</p>
       </section>
+
+      {study.story && (
+        <section className="case-context case-overview-redesign shell" aria-labelledby="case-delivery-title">
+          <aside><span>PROJECT DELIVERY</span><b>{study.project}</b></aside>
+          <article>
+            <h2 id="case-delivery-title">What the live site delivers</h2>
+            <p>{study.result}</p>
+          </article>
+        </section>
+      )}
 
       <section className="next-case next-case-redesign"><div className="shell"><p>MORE CLIENT WORK</p><Link href={`/case-studies/${next.slug}`}>{next.project}<span>↗</span></Link></div></section>
       <section className="small-cta shell"><h2>Planning a similar project?</h2><p>Tell us what your website needs to do better.</p><Link className="btn btn-primary" href="/contact">Discuss your project <span>↗</span></Link></section>
