@@ -5,7 +5,6 @@ const sites = [
   ['team-ecc','https://www.teamecc.com/'],
   ['fleurs-martello','https://fleursmartello.ca/'],
   ['robinson-powersports','https://www.robinsonpowersports.com/'],
-  ['millat-sports','https://www.millatsports.com.pk/'],
   ['implementation-engineers','https://www.implementation.com/'],
   ['republic-powersports','https://www.republicpssanantonio.com/'],
 ];

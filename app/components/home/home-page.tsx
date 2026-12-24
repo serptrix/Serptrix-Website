@@ -24,7 +24,6 @@ const clientMarks: { name: string; domain: string; logo?: string }[] = [
   { name: "Escondido Cycle Center", domain: "teamecc.com" },
   { name: "Fleurs Martello", domain: "fleursmartello.ca" },
   { name: "Robinson Powersports", domain: "robinsonpowersports.com" },
-  { name: "Millat Sports", domain: "millatsports.com.pk" },
   { name: "Implementation Engineers", domain: "implementation.com" },
   { name: "Republic Powersports San Antonio", domain: "republicpssanantonio.com" },
 ];

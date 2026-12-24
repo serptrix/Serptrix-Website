@@ -318,37 +318,6 @@ const rawCaseStudies:CaseStudy[]=[
     ],
   },
   {
-    slug: "millat-sports-cricket-commerce",
-    project: "Millat Sports",
-    domain: "millatsports.com.pk",
-    mobileVisualSlug: "millat-sports",
-    industry: "Cricket equipment & ecommerce",
-    challenge: "Help players find cricket equipment online and make product selection, ordering and support information easier to reach.",
-    services: [...commerceProjectServices],
-    summary: "An ecommerce experience for cricket equipment, organized around product discovery and purchase confidence. The work brought together storefront design, development, optimization and SEO, with Meta advertising and marketing supporting the online retail journey.",
-    result: "Players can browse cricket equipment by category, compare products and reach the online shop from the homepage.",
-    status: "placeholder",
-    visualSlug: "millat-sports",
-    story: [
-      {
-        "heading": "Start with the player’s kit list",
-        "body": "We built the visual hierarchy around bats, protective equipment, shoes and bags. Cricket photography and category labels help players find a single replacement item or assemble a kit."
-      },
-      {
-        "heading": "Develop a mobile storefront",
-        "body": "We adapted the desktop catalogue for small screens with compact navigation, product search and direct shopping links. Product pages carry the customer from equipment selection to ordering."
-      },
-      {
-        "heading": "Make specialist products searchable",
-        "body": "We organized category headings and internal links around specific equipment searches, including cricket bats and protective gear. Website optimization focused on image-heavy storefront pages."
-      },
-      {
-        "heading": "Connect Meta Ads to product categories",
-        "body": "We used product graphics and cricket photography in Meta campaigns and directed shoppers to the equipment featured in each ad."
-      }
-    ],
-  },
-  {
     slug: "implementation-engineers-website",
     project: "Implementation Engineers",
     domain: "implementation.com",
