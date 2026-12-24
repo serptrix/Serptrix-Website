@@ -227,12 +227,181 @@ const rawCaseStudies:CaseStudy[]=[
       },
     ],
   },
-  {slug:"team-ecc-digital-presence",project:"Escondido Cycle Center",domain:"teamecc.com",visualSlug:"team-ecc",mobileVisualSlug:"team-ecc",captureFormat:"webp",captureHeights:{desktop:441,mobile:504},industry:"Powersports dealership",challenge:"Help riders compare motorcycles, ATVs and watercraft, then connect them with the right inventory, service or parts team.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO"],summary:"A powersports dealership experience for Escondido Cycle Center, organized around its motorcycle, ATV and watercraft inventory, dealership information and ownership support. The project scope covered website and graphic design, responsive development, optimization and SEO.",result:"Website and search work delivered; no public performance figures supplied.",status:"placeholder"},
-  {slug:"fleurs-martello-online-store",project:"Fleurs Martello",domain:"fleursmartello.ca",visualSlug:"fleurs-martello",industry:"Florist & ecommerce",challenge:"Present a visual floral range online and make browsing, seasonal discovery and purchase straightforward.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO","Meta Ads & Marketing"],summary:"A floral ecommerce experience shaped around imagery, product discovery and a simple route from inspiration to order. Design, storefront development, optimization and SEO were paired with Meta advertising and marketing to support online sales.",result:"Ecommerce and marketing work delivered; no public performance figures supplied.",status:"placeholder"},
-  {slug:"robinson-powersports-dealer-site",project:"Robinson Powersports",domain:"robinsonpowersports.com",visualSlug:"robinson-powersports",mobileVisualSlug:"robinson-powersports",industry:"Powersports retail",challenge:"Help riders explore vehicle categories and move from online research to the right sales, service or parts conversation.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO"],summary:"A dealership website designed around the practical paths customers need: inventory discovery, brand and category exploration, and clear connections to sales, service and parts. Responsive development, optimization and SEO support local discovery and usability.",result:"Website and search work delivered; no public performance figures supplied.",status:"placeholder"},
-  {slug:"millat-sports-cricket-commerce",project:"Millat Sports",domain:"millatsports.com.pk",mobileVisualSlug:"millat-sports",industry:"Cricket equipment & ecommerce",challenge:"Help players find cricket equipment online and make product selection, ordering and support information easier to reach.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO","Meta Ads & Marketing"],summary:"An ecommerce experience for cricket equipment, organized around product discovery and purchase confidence. The work brought together storefront design, development, optimization and SEO, with Meta advertising and marketing supporting the online retail journey.",result:"Ecommerce and marketing work delivered; no public performance figures supplied.",status:"placeholder"},
-  {slug:"implementation-engineers-website",project:"Implementation Engineers",domain:"implementation.com",visualSlug:"implementation-engineers",mobileVisualSlug:"implementation-engineers",industry:"Operations consulting",challenge:"Explain a specialized implementation approach and make a complex global service portfolio easier to explore.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO"],summary:"A corporate web experience for an operations implementation firm, structured to communicate its methodology, industries and capabilities. Design and development were paired with optimization and SEO to support clear navigation and discovery across a deep content offering.",result:"Website and search work delivered; no public performance figures supplied.",status:"placeholder"},
-  {slug:"republic-powersports-dealer-site",project:"Republic Powersports San Antonio",domain:"republicpssanantonio.com",visualSlug:"republic-powersports",mobileVisualSlug:"republic-powersports",industry:"Powersports & marine retail",challenge:"Bring a broad mix of vehicle, marine, inventory and ownership support information into a useful local dealership journey.",services:["Website Design","Graphic Design","Website Development","Website Optimization","SEO"],summary:"A dealership experience for riders and boaters exploring inventory, brands, service, parts and financing. The engagement connected design and responsive development with optimization and local SEO, helping customers move from category research to a relevant dealership contact.",result:"Website and search work delivered; no public performance figures supplied.",status:"placeholder"},
+  {
+    slug: "team-ecc-digital-presence",
+    project: "Escondido Cycle Center",
+    domain: "teamecc.com",
+    visualSlug: "team-ecc",
+    mobileVisualSlug: "team-ecc",
+    captureFormat: "webp",
+    captureHeights: {
+      "desktop": 441,
+      "mobile": 504
+    },
+    industry: "Powersports dealership",
+    challenge: "Help riders compare motorcycles, ATVs and watercraft, then connect them with the right inventory, service or parts team.",
+    services: [...websiteProjectServices],
+    summary: "A powersports dealership experience for Escondido Cycle Center, organized around its motorcycle, ATV and watercraft inventory, dealership information and ownership support. The project scope covered website and graphic design, responsive development, optimization and SEO.",
+    result: "Riders can browse eight manufacturers, search inventory and find the Escondido showroom’s hours and phone number from the homepage.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Put the brands first",
+        "body": "We used manufacturer logos as shopping links. A rider looking for Honda or Yamaha can go straight to the brand, while someone comparing vehicles can start with the inventory menu."
+      },
+      {
+        "heading": "Keep showroom contact within reach",
+        "body": "We built a desktop header with inventory search and a mobile header with direct access to calls, directions and opening hours. The vertical brand list gives each manufacturer its own tap target."
+      },
+      {
+        "heading": "Connect local searches to ownership support",
+        "body": "We organized inventory, parts and service information around Escondido searches. The same navigation supports riders shopping for a vehicle and owners returning for maintenance."
+      }
+    ],
+  },
+  {
+    slug: "fleurs-martello-online-store",
+    project: "Fleurs Martello",
+    domain: "fleursmartello.ca",
+    visualSlug: "fleurs-martello",
+    industry: "Florist & ecommerce",
+    challenge: "Present a visual floral range online and make browsing, seasonal discovery and purchase straightforward.",
+    services: [...commerceProjectServices],
+    summary: "A floral ecommerce experience shaped around imagery, product discovery and a simple route from inspiration to order. Design, storefront development, optimization and SEO were paired with Meta advertising and marketing to support online sales.",
+    result: "Customers can explore floral collections, choose an arrangement and review delivery details before placing an order in Montreal.",
+    status: "placeholder",
+    mobileVisualSlug: "fleurs-martello",
+    story: [
+      {
+        "heading": "Let shoppers start with the occasion",
+        "body": "We used large bouquet photographs and clear collection names to help shoppers pick an arrangement for a gift, a celebration or a wedding."
+      },
+      {
+        "heading": "Make ordering work on a phone",
+        "body": "We developed responsive collection and product pages with room for arrangement photos, selection options and delivery information. Customers can review their choice before adding it to the cart."
+      },
+      {
+        "heading": "Connect local search with delivery",
+        "body": "We worked on page titles, collection descriptions and internal links around Montreal flower delivery. This gives visitors who land on a collection a direct route to arrangements and ordering details."
+      },
+      {
+        "heading": "Match seasonal ads to the flowers on sale",
+        "body": "We paired Meta Ads creative with seasonal collections so shoppers could see the arrangements featured in a promotion when they arrived at the store."
+      }
+    ],
+  },
+  {
+    slug: "robinson-powersports-dealer-site",
+    project: "Robinson Powersports",
+    domain: "robinsonpowersports.com",
+    visualSlug: "robinson-powersports",
+    mobileVisualSlug: "robinson-powersports",
+    industry: "Powersports retail",
+    challenge: "Help riders explore vehicle categories and move from online research to the right sales, service or parts conversation.",
+    services: [...websiteProjectServices],
+    summary: "A dealership website designed around the practical paths customers need: inventory discovery, brand and category exploration, and clear connections to sales, service and parts. Responsive development, optimization and SEO support local discovery and usability.",
+    result: "Riders can check new and used inventory, explore financing or reach the parts and service departments directly.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Separate buying from ownership",
+        "body": "We gave inventory and service requests distinct places on the homepage. The design pairs large vehicle imagery with clear labels for riders who already know which department they need."
+      },
+      {
+        "heading": "Build direct routes to the dealership",
+        "body": "We developed responsive links for new inventory, used vehicles, financing and trade-ins. On compact screens these actions stack in a single column so each one stays easy to select."
+      },
+      {
+        "heading": "Organize search around rider needs",
+        "body": "We grouped vehicle listings separately from parts and service content. Our SEO work connected local dealership searches to the relevant inventory or support page."
+      }
+    ],
+  },
+  {
+    slug: "millat-sports-cricket-commerce",
+    project: "Millat Sports",
+    domain: "millatsports.com.pk",
+    mobileVisualSlug: "millat-sports",
+    industry: "Cricket equipment & ecommerce",
+    challenge: "Help players find cricket equipment online and make product selection, ordering and support information easier to reach.",
+    services: [...commerceProjectServices],
+    summary: "An ecommerce experience for cricket equipment, organized around product discovery and purchase confidence. The work brought together storefront design, development, optimization and SEO, with Meta advertising and marketing supporting the online retail journey.",
+    result: "Players can browse cricket equipment by category, compare products and reach the online shop from the homepage.",
+    status: "placeholder",
+    visualSlug: "millat-sports",
+    story: [
+      {
+        "heading": "Start with the player’s kit list",
+        "body": "We built the visual hierarchy around bats, protective equipment, shoes and bags. Cricket photography and category labels help players find a single replacement item or assemble a kit."
+      },
+      {
+        "heading": "Develop a mobile storefront",
+        "body": "We adapted the desktop catalogue for small screens with compact navigation, product search and direct shopping links. Product pages carry the customer from equipment selection to ordering."
+      },
+      {
+        "heading": "Make specialist products searchable",
+        "body": "We organized category headings and internal links around specific equipment searches, including cricket bats and protective gear. Website optimization focused on image-heavy storefront pages."
+      },
+      {
+        "heading": "Connect Meta Ads to product categories",
+        "body": "We used product graphics and cricket photography in Meta campaigns and directed shoppers to the equipment featured in each ad."
+      }
+    ],
+  },
+  {
+    slug: "implementation-engineers-website",
+    project: "Implementation Engineers",
+    domain: "implementation.com",
+    visualSlug: "implementation-engineers",
+    mobileVisualSlug: "implementation-engineers",
+    industry: "Operations consulting",
+    challenge: "Explain a specialized implementation approach and make a complex global service portfolio easier to explore.",
+    services: [...websiteProjectServices],
+    summary: "A corporate web experience for an operations implementation firm, structured to communicate its methodology, industries and capabilities. Design and development were paired with optimization and SEO to support clear navigation and discovery across a deep content offering.",
+    result: "Operations leaders can review the firm’s implementation approach, explore specialist capabilities and download a brochure or request an evaluation.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Explain what implementation involves",
+        "body": "We gave the firm’s approach priority on the homepage. The design connects that introduction to industries and capabilities so an operations leader can find an example relevant to their business."
+      },
+      {
+        "heading": "Offer two ways to explore the work",
+        "body": "We developed separate routes for visitors who want to read the brochure and those ready to request an executive evaluation. Both actions remain accessible on smaller screens."
+      },
+      {
+        "heading": "Connect capabilities with industry searches",
+        "body": "We structured headings and internal links around operational challenges and the industries the firm serves. This gives readers a path from a specialist service page back to the firm’s methodology."
+      }
+    ],
+  },
+  {
+    slug: "republic-powersports-dealer-site",
+    project: "Republic Powersports San Antonio",
+    domain: "republicpssanantonio.com",
+    visualSlug: "republic-powersports",
+    mobileVisualSlug: "republic-powersports",
+    industry: "Powersports & marine retail",
+    challenge: "Bring a broad mix of vehicle, marine, inventory and ownership support information into a useful local dealership journey.",
+    services: [...websiteProjectServices],
+    summary: "A dealership experience for riders and boaters exploring inventory, brands, service, parts and financing. The engagement connected design and responsive development with optimization and local SEO, helping customers move from category research to a relevant dealership contact.",
+    result: "San Antonio shoppers can explore new and pre-owned vehicles, compare financing options and reach the dealership for parts or service.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Prioritize inventory and service",
+        "body": "We designed the homepage around the tasks customers bring to a dealership. New vehicles, pre-owned stock and trade-ins share a clear menu alongside parts and service."
+      },
+      {
+        "heading": "Build for research on the move",
+        "body": "We developed responsive inventory links and contact options. On a phone, shoppers can move from a vehicle category to a call or directions without searching through the full desktop menu."
+      },
+      {
+        "heading": "Support San Antonio discovery",
+        "body": "We organized vehicle and marine categories alongside local dealership information. SEO and page optimization connected searches for inventory, financing and service with the relevant department."
+      }
+    ],
+  },
 ];
 
 export function validateCaseStudy(item:CaseStudy){
