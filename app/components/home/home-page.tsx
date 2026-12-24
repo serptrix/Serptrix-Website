@@ -14,13 +14,16 @@ const socFix = `
 @media(max-width:900px){.srx-home-root .soc{flex-wrap:nowrap!important;gap:8px}.srx-home-root .soc a{flex:0 0 40px;width:40px!important;height:40px!important}.srx-home-root .soc a svg{width:20px!important;height:20px!important}}
 `;
 
-const clientMarks = [
-  { name: "Steelmart", domain: "steelmart.com.au" },
+const clientMarks: { name: string; domain: string; logo?: string }[] = [
+  { name: "Cricket Never Stops", domain: "cricketneverstops.com", logo: "cricket-never-stops.webp" },
+  { name: "Razab", domain: "razab.com", logo: "razab.webp" },
+  { name: "Shazo", domain: "shazo.com", logo: "shazo.webp" },
+  { name: "Reza Nassab", domain: "www.rezanassab.com", logo: "reza-nassab.webp" },
+  { name: "Deansgate Hospital", domain: "deansgatehospital.com", logo: "deansgate-hospital.webp" },
+  { name: "CLNQ", domain: "www.clnq.com", logo: "clnq.webp" },
   { name: "Escondido Cycle Center", domain: "teamecc.com" },
   { name: "Fleurs Martello", domain: "fleursmartello.ca" },
   { name: "Robinson Powersports", domain: "robinsonpowersports.com" },
-  { name: "Bijoux Éclore", domain: "bijouxeclore.com" },
-  { name: "Clinique Dentaire Cartier", domain: "cliniquedentairecartier.com" },
   { name: "Millat Sports", domain: "millatsports.com.pk" },
   { name: "Implementation Engineers", domain: "implementation.com" },
   { name: "Republic Powersports San Antonio", domain: "republicpssanantonio.com" },
@@ -30,7 +33,7 @@ const clientLogoSection = `
 <section class="client-logo-section" aria-label="Clients and credentials">
   <div class="w">
     <div class="client-logo-heading">
-      <div><p class="k">Clients and credentials</p><h2>Work across nine client websites.</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, floristry and professional services.</p></div>
+      <div><p class="k">Clients and credentials</p><h2>Selected client websites</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, floristry and professional services.</p></div>
       <div class="client-logo-controls" aria-label="Carousel controls">
         <button type="button" data-client-logo-prev aria-label="Show previous client logos">←</button>
         <button type="button" data-client-logo-next aria-label="Show next client logos">→</button>
@@ -38,7 +41,13 @@ const clientLogoSection = `
     </div>
     <div class="client-logo-carousel" role="region" aria-label="Client website logos">
       <ul class="client-logo-track" tabindex="0">
-        ${clientMarks.map(({ name, domain }) => `<li><a href="https://${domain}/" target="_blank" rel="noreferrer noopener" aria-label="Visit ${name}"><img src="https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128" alt="" width="44" height="44" loading="lazy"><span>${name}</span></a></li>`).join("")}
+        ${clientMarks.map(({ name, domain, logo }) => {
+          const imageUrl = logo
+            ? `/client-logos/${logo}`
+            : `https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128`;
+
+          return `<li><a${logo ? ' class="client-logo-wordmark"' : ""} href="https://${domain}/" target="_blank" rel="noreferrer noopener" aria-label="Visit ${name}"><img src="${imageUrl}" alt="" width="${logo ? 132 : 44}" height="44" loading="lazy"><span>${name}</span></a></li>`;
+        }).join("")}
       </ul>
     </div>
   </div>
@@ -60,6 +69,8 @@ const clientLogoCss = `
 .srx-home-root .client-logo-track a:hover{transform:translateY(-3px);border-color:rgba(9,16,95,.28);box-shadow:0 14px 30px rgba(9,16,95,.1)}
 .srx-home-root .client-logo-track img{display:block;flex:0 0 44px;width:44px;height:44px;object-fit:contain}
 .srx-home-root .client-logo-track span{font:650 13px/1.35 Schibsted Grotesk,sans-serif}
+.srx-home-root .client-logo-track .client-logo-wordmark{flex-direction:column;justify-content:center;gap:6px;text-align:center}
+.srx-home-root .client-logo-track .client-logo-wordmark img{flex:none;width:132px;max-width:100%}
 @media(max-width:680px){.srx-home-root .client-logo-section{padding-block:34px}.srx-home-root .client-logo-heading{align-items:flex-start;gap:16px}.srx-home-root .client-logo-heading>div:first-child{min-width:0}.srx-home-root .client-logo-heading h2{font-size:clamp(23px,7vw,31px)}.srx-home-root .client-logo-heading p:last-child{font-size:12px}.srx-home-root .client-logo-controls{gap:6px}.srx-home-root .client-logo-controls button{width:38px;height:38px;font-size:18px}.srx-home-root .client-logo-track{gap:10px}.srx-home-root .client-logo-track li{flex-basis:68%}.srx-home-root .client-logo-track a{min-height:90px;padding:14px}}
 @media(prefers-reduced-motion:reduce){.srx-home-root .client-logo-track{scroll-behavior:auto}.srx-home-root .client-logo-track a{transition:none}}
 `;
