@@ -25,12 +25,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-function ScreenFrame({ src, alt, domain, mobile = false }: { src: string; alt: string; domain: string; mobile?: boolean }) {
+function ScreenFrame({ src, alt, domain, height, mobile = false }: { height: number; src: string; alt: string; domain: string; mobile?: boolean }) {
   if (mobile) {
     return (
       <div className="screen-frame screen-frame-mobile">
         <div className="phone-island" aria-hidden="true" />
-        <Image src={src} alt={alt} width={390} height={800} sizes="(max-width: 760px) 78vw, 290px" />
+        <Image src={src} alt={alt} width={390} height={height} style={{ aspectRatio: `${mobile ? 390 : 1200} / ${height}` }} sizes="(max-width: 760px) 78vw, 290px" />
       </div>
     );
   }
@@ -41,7 +41,7 @@ function ScreenFrame({ src, alt, domain, mobile = false }: { src: string; alt: s
         <span /><span /><span />
         <address>{domain}</address>
       </div>
-      <Image src={src} alt={alt} width={1200} height={800} sizes="(max-width: 760px) 100vw, 75vw" />
+      <Image src={src} alt={alt} width={1200} height={height} style={{ aspectRatio: `${mobile ? 390 : 1200} / ${height}` }} sizes="(max-width: 760px) 100vw, 75vw" />
     </div>
   );
 }
@@ -52,6 +52,7 @@ export default async function CaseDetail({ params }: Props) {
   if (!study) return <NotFoundView />;
   const next = caseStudies[(caseStudies.indexOf(study) + 1) % caseStudies.length];
   const ecommerce = study.services.includes("Meta Ads & Marketing");
+  const heights = study.captureHeights ?? { desktop: 800, mobile: 800 };
   const captureFormat = study.captureFormat ?? "png";
 
   return (
@@ -96,13 +97,13 @@ export default async function CaseDetail({ params }: Props) {
           </header>
           <div className="case-screenshot-pair">
             <figure className={`case-screenshot-desktop${study.visualSlug ? "" : " case-capture-pending"}`}>
-              <figcaption><span>01</span><strong>Desktop</strong><small>1200 × 800</small></figcaption>
-              {study.visualSlug ? <ScreenFrame src={`/project-shots/desktop/${study.visualSlug}.${captureFormat}`} alt={`${study.project} homepage on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
+              <figcaption><span>01</span><strong>Desktop</strong><small>1200 × {heights.desktop}</small></figcaption>
+              {study.visualSlug ? <ScreenFrame height={heights.desktop} src={`/project-shots/desktop/${study.visualSlug}.${captureFormat}`} alt={`${study.project} homepage on desktop`} domain={study.domain} /> : <div><b>Desktop capture unavailable</b><p>The desktop hero did not finish loading in the captured page.</p></div>}
             </figure>
             {study.mobileVisualSlug ? (
               <figure className="case-screenshot-mobile">
-                <figcaption><span>02</span><strong>Mobile</strong><small>390 × 800</small></figcaption>
-                <ScreenFrame src={`/project-shots/mobile/${study.mobileVisualSlug}.${captureFormat}`} alt={`${study.project} homepage on mobile`} domain={study.domain} mobile />
+                <figcaption><span>02</span><strong>Mobile</strong><small>390 × {heights.mobile}</small></figcaption>
+                <ScreenFrame height={heights.mobile} src={`/project-shots/mobile/${study.mobileVisualSlug}.${captureFormat}`} alt={`${study.project} homepage on mobile`} domain={study.domain} mobile />
               </figure>
             ) : (
               <figure className="case-screenshot-mobile case-capture-pending">
