@@ -14,25 +14,51 @@ const socFix = `
 @media(max-width:900px){.srx-home-root .soc{flex-wrap:nowrap!important;gap:8px}.srx-home-root .soc a{flex:0 0 40px;width:40px!important;height:40px!important}.srx-home-root .soc a svg{width:20px!important;height:20px!important}}
 `;
 
-const clientMarks: { name: string; domain: string; logo?: string }[] = [
-  { name: "Cricket Never Stops", domain: "cricketneverstops.com", logo: "cricket-never-stops.webp" },
-  { name: "Razab", domain: "razab.com", logo: "razab.webp" },
-  { name: "Shazo", domain: "shazo.com", logo: "shazo.webp" },
-  { name: "Reza Nassab", domain: "www.rezanassab.com", logo: "reza-nassab.webp" },
-  { name: "Deansgate Hospital", domain: "deansgatehospital.com", logo: "deansgate-hospital.webp" },
-  { name: "CLNQ", domain: "www.clnq.com", logo: "clnq.webp" },
-  { name: "Escondido Cycle Center", domain: "teamecc.com" },
-  { name: "Fleurs Martello", domain: "fleursmartello.ca" },
-  { name: "Robinson Powersports", domain: "robinsonpowersports.com" },
-  { name: "Implementation Engineers", domain: "implementation.com" },
-  { name: "Republic Powersports San Antonio", domain: "republicpssanantonio.com" },
-];
+export type HomeProject = {
+  slug: string;
+  project: string;
+  domain: string;
+  industry: string;
+  screenshot: string;
+  logo?: string;
+  feature?: string;
+};
 
-const clientLogoSection = `
+function projectList(projects: HomeProject[]) {
+  const featured = projects.filter((item) => item.feature);
+  const others = projects.filter((item) => !item.feature);
+
+  return `
+    <div class="gr">
+      ${featured.map(({ slug, project, industry, screenshot, feature }) => `
+        <article class="pa pl s4 r wk">
+          <div class="img" style="min-height:250px;overflow:hidden">
+            <img src="${screenshot}" alt="${project} homepage" loading="lazy" style="width:100%;height:250px;object-fit:cover;object-position:top">
+          </div>
+          <div class="tx">
+            <span class="k">${industry}</span>
+            <h3 style="font-size:24px;margin-top:8px">${project}</h3>
+            <p>${feature}</p>
+            <a href="/case-studies/${slug}">View project ↗</a>
+          </div>
+        </article>`).join("")}
+    </div>
+    <nav class="project-directory" aria-label="More case studies">
+      ${others.map(({ slug, project, industry, screenshot }) => `
+        <a href="/case-studies/${slug}">
+          <img loading="lazy" src="${screenshot}" alt="" width="84" height="60">
+          <span><strong>${project}</strong><small>${industry}</small></span>
+          <span aria-hidden="true">↗</span>
+        </a>`).join("")}
+    </nav>
+    <p style="margin-top:28px"><a href="/case-studies">Explore all ${projects.length} case studies ↗</a></p>`;
+}
+
+const clientLogoSection = (projects: HomeProject[]) => `
 <section class="client-logo-section" aria-label="Clients and credentials">
   <div class="w">
     <div class="client-logo-heading">
-      <div><p class="k">Clients and credentials</p><h2>Selected client websites</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, floristry and professional services.</p></div>
+      <div><p class="k">Clients and credentials</p><h2>Client case studies</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, floristry and professional services.</p></div>
       <div class="client-logo-controls" aria-label="Carousel controls">
         <button type="button" data-client-logo-prev aria-label="Show previous client logos">←</button>
         <button type="button" data-client-logo-next aria-label="Show next client logos">→</button>
@@ -40,12 +66,12 @@ const clientLogoSection = `
     </div>
     <div class="client-logo-carousel" role="region" aria-label="Client website logos">
       <ul class="client-logo-track" tabindex="0">
-        ${clientMarks.map(({ name, domain, logo }) => {
+        ${projects.map(({ project: name, domain, logo, slug }) => {
           const imageUrl = logo
             ? `/client-logos/${logo}`
             : `https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128`;
 
-          return `<li><a${logo ? ' class="client-logo-wordmark"' : ""} href="https://${domain}/" target="_blank" rel="noreferrer noopener" aria-label="Visit ${name}"><img src="${imageUrl}" alt="" width="${logo ? 132 : 44}" height="44" loading="lazy"><span>${name}</span></a></li>`;
+          return `<li><a${logo ? ' class="client-logo-wordmark"' : ""} href="/case-studies/${slug}" aria-label="View ${name} case study"><img src="${imageUrl}" alt="" width="${logo ? 132 : 44}" height="44" loading="lazy"><span>${name}</span></a></li>`;
         }).join("")}
       </ul>
     </div>
@@ -74,9 +100,12 @@ const clientLogoCss = `
 @media(prefers-reduced-motion:reduce){.srx-home-root .client-logo-track{scroll-behavior:auto}.srx-home-root .client-logo-track a{transition:none}}
 `;
 
-const homeWithClientLogos = homeMarkup.replace("<!--CLIENT_LOGOS-->", clientLogoSection);
 
-export default function HomePage() {
+
+export default function HomePage({ projects }: { projects: HomeProject[] }) {
+  const portfolio = homeMarkup
+    .replace("<!--CLIENT_LOGOS-->", () => clientLogoSection(projects))
+    .replace("<!--PROJECT_LIST-->", () => projectList(projects));
   const rootRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -137,7 +166,7 @@ export default function HomePage() {
       <div
         ref={rootRef}
         className="srx-home-root srx-nav"
-        dangerouslySetInnerHTML={{ __html: injectServicesMegaMenu(homeWithClientLogos) }}
+        dangerouslySetInnerHTML={{ __html: injectServicesMegaMenu(portfolio) }}
         suppressHydrationWarning
       />
     </>
