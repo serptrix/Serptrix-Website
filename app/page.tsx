@@ -9,15 +9,18 @@ const highlights: Record<string, string> = {
   shazo: "We grouped storage sets by ingredient and kitchen space, from spice jars to countertop containers.",
 };
 
-const wordmarks = new Set(["cricket-never-stops", "razab", "shazo", "reza-nassab", "deansgate-hospital", "clnq"]);
+const wordmarks = new Set([
+  "cricket-never-stops", "razab", "shazo", "reza-nassab", "deansgate-hospital", "clnq",
+  "auksales", "lewis-park", "sommet-recovery", "amny", "sr-towing",
+]);
 
-const projects = caseStudies.map(({ slug, project, domain, industry, visualSlug, captureFormat }) => ({
+const projects = caseStudies.map(({ slug, project, industry, visualSlug, captureFormat }) => ({
   slug,
   project,
-  domain,
   industry,
-  screenshot: `/project-shots/desktop/${visualSlug}.${captureFormat ?? "png"}`,
-  logo: wordmarks.has(slug) ? `${slug}.webp` : undefined,
+  screenshot: visualSlug ? `/project-shots/desktop/${visualSlug}.${captureFormat ?? "png"}` : undefined,
+  logo: `${slug}.webp`,
+  wordmark: wordmarks.has(slug),
   feature: highlights[slug],
 }));
 

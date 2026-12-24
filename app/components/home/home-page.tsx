@@ -17,10 +17,10 @@ const socFix = `
 export type HomeProject = {
   slug: string;
   project: string;
-  domain: string;
   industry: string;
-  screenshot: string;
-  logo?: string;
+  screenshot?: string;
+  wordmark: boolean;
+  logo: string;
   feature?: string;
 };
 
@@ -44,9 +44,9 @@ function projectList(projects: HomeProject[]) {
         </article>`).join("")}
     </div>
     <nav class="project-directory" aria-label="More case studies">
-      ${others.map(({ slug, project, industry, screenshot }) => `
+      ${others.map(({ slug, project, industry, screenshot, logo }) => `
         <a href="/case-studies/${slug}">
-          <img loading="lazy" src="${screenshot}" alt="" width="84" height="60">
+          <img loading="lazy" class="${screenshot ? "project-shot" : "project-brand"}" src="${screenshot ?? `/client-logos/${logo}`}" alt="" width="84" height="60">
           <span><strong>${project}</strong><small>${industry}</small></span>
           <span aria-hidden="true">↗</span>
         </a>`).join("")}
@@ -58,7 +58,7 @@ const clientLogoSection = (projects: HomeProject[]) => `
 <section class="client-logo-section" aria-label="Clients and credentials">
   <div class="w">
     <div class="client-logo-heading">
-      <div><p class="k">Clients and credentials</p><h2>Client case studies</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, floristry and professional services.</p></div>
+      <div><p class="k">Clients and credentials</p><h2>Client case studies</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, dealerships, publishing and professional services.</p></div>
       <div class="client-logo-controls" aria-label="Carousel controls">
         <button type="button" data-client-logo-prev aria-label="Show previous client logos">←</button>
         <button type="button" data-client-logo-next aria-label="Show next client logos">→</button>
@@ -66,12 +66,10 @@ const clientLogoSection = (projects: HomeProject[]) => `
     </div>
     <div class="client-logo-carousel" role="region" aria-label="Client website logos">
       <ul class="client-logo-track" tabindex="0">
-        ${projects.map(({ project: name, domain, logo, slug }) => {
-          const imageUrl = logo
-            ? `/client-logos/${logo}`
-            : `https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128`;
+        ${projects.map(({ project: name, logo, slug, wordmark }) => {
+          const imageUrl = `/client-logos/${logo}`;
 
-          return `<li><a${logo ? ' class="client-logo-wordmark"' : ""} href="/case-studies/${slug}" aria-label="View ${name} case study"><img src="${imageUrl}" alt="" width="${logo ? 132 : 44}" height="44" loading="lazy"><span>${name}</span></a></li>`;
+          return `<li><a${wordmark ? ' class="client-logo-wordmark"' : ""} href="/case-studies/${slug}" aria-label="View ${name} case study"><img src="${imageUrl}" alt="" width="${wordmark ? 132 : 44}" height="44" loading="lazy"><span>${name}</span></a></li>`;
         }).join("")}
       </ul>
     </div>

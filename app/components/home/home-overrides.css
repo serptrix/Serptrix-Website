@@ -276,3 +276,18 @@ body:has(.srx-home-root) .site3-footer {
   .srx-home-root .project-directory a { grid-template-columns: 68px minmax(0, 1fr) auto; gap: 12px; }
   .srx-home-root .project-directory strong { font-size: 16px; }
 }
+
+.srx-home-root .project-directory img.project-brand {
+  object-fit: contain;
+  object-position: center;
+  padding: 9px;
+  background: #eff1f6;
+}
+.srx-home-root .project-directory small { overflow-wrap: anywhere; }
+.srx-home-root .client-logo-track a span { min-width: 0; overflow-wrap: anywhere; }
+.srx-home-root .client-logo-track img[src$="/sommet-recovery.webp"],
+.srx-home-root .project-directory img[src$="/sommet-recovery.webp"] {
+  background: #09105f;
+  border-radius: 6px;
+  padding: 5px;
+}

@@ -7,8 +7,8 @@ const files = [
 ];
 
 const email = "info@serptrix.com";
-const phoneDisplay = "+1 540 242 1808";
-const phoneTel = "+15402421808";
+const phoneDisplay = "+1 415 874 1102";
+const phoneTel = "+14158741102";
 
 for (const [file, name] of files) {
   const src = fs.readFileSync(file, "utf8");

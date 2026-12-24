@@ -6,29 +6,28 @@ import type { CaseStudy } from "@/content/site-data";
 
 const options = [
   "All",
-  "B2B SaaS",
+  "Powersports",
+  "Marine & RV",
+  "Healthcare",
   "Ecommerce",
   "Professional Services",
-  "Development",
-  "AI & Technology",
-  "Digital Marketing",
+  "Automotive",
+  "Education & Media",
+  "Paid Social",
 ] as const;
 
 function matchesFilter(item: CaseStudy, filter: (typeof options)[number]) {
   if (filter === "All") return true;
-  if (filter === "B2B SaaS" || filter === "Professional Services") return item.industry === filter;
+  if (filter === "Powersports") return /powersports|motorcycle/i.test(item.industry);
+  if (filter === "Marine & RV") return /marine|RV retail/i.test(item.industry);
+  if (filter === "Healthcare") return /hospital|clinic|specialist practice/i.test(item.industry);
+  if (filter === "Professional Services") return /consulting|repair|roadside/i.test(item.industry);
   if (filter === "Ecommerce") return /ecommerce/i.test(item.industry);
-  if (filter === "Development") {
+  if (filter === "Automotive") return /dealership|repair|roadside|retail|powersports/i.test(item.industry);
+  if (filter === "Education & Media") return /education|media/i.test(item.industry);
+  if (filter === "Paid Social") {
     return item.services.some((service) =>
-      /Website Development|SaaS Development|Ecommerce Development/.test(service),
-    );
-  }
-  if (filter === "AI & Technology") {
-    return item.services.some((service) => /AI Development|AI Automation|Digital Strategy/.test(service));
-  }
-  if (filter === "Digital Marketing") {
-    return item.services.some((service) =>
-      /SEO|Meta Ads|Social Media Marketing|Performance Marketing/.test(service),
+      /Meta Ads|Social Media Marketing|Performance Marketing/.test(service),
     );
   }
   return false;
@@ -57,7 +56,7 @@ export function CaseLibrary({ items }: { items: CaseStudy[] }) {
                   <img src={`/project-shots/${item.visualSlug ? "desktop" : "mobile"}/${item.visualSlug ?? item.mobileVisualSlug}.${item.captureFormat ?? "png"}`} alt={`${item.project} homepage hero`} loading="lazy" />
                 </picture>
               ) : (
-                <strong className="client-wordmark">{item.project}</strong>
+                <div className="library-brand"><img src={`/client-logos/${item.slug}.webp`} alt="" loading="lazy" /><strong>{item.project}</strong></div>
               )}
               <span>{item.industry}</span>
             </div>

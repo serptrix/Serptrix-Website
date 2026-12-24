@@ -371,6 +371,787 @@ const rawCaseStudies:CaseStudy[]=[
       }
     ],
   },
+  {
+    slug: "auksales",
+    project: "AUKSales",
+    domain: "auksales.com",
+    visualSlug: "auksales",
+    mobileVisualSlug: "auksales",
+    captureFormat: "webp",
+    industry: "Wholesale & ecommerce",
+    challenge: "Help a reseller replenish classroom supplies without having to reconstruct last season’s order from scratch.",
+    services: [...commerceProjectServices],
+    summary: "A school supply buyer often knows which products need restocking before they know the exact item number. The wholesale store has to support both ways of shopping.",
+    result: "Retailers can browse by category, find restock options and see how to become a reseller.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Separate wholesale from individual shopping",
+        "body": "We gave case quantities a prominent place in the merchandising and paired the wholesale catalogue with links to the brand’s retail channels."
+      },
+      {
+        "heading": "Make a repeat order easy to start",
+        "body": "We paired the category menu with a dedicated restock route. A retailer looking for planners can bypass seasonal promotions and go straight to supplies."
+      },
+      {
+        "heading": "Keep the campaign promise visible",
+        "body": "We matched seasonal graphics and search copy to the relevant collections. A paid social click about a holiday range has a clear destination beyond the first banner."
+      }
+    ],
+  },
+  {
+    slug: "lewis-park",
+    project: "Lewis Park",
+    domain: "www.lewispark.ca",
+    visualSlug: "lewis-park",
+    mobileVisualSlug: "lewis-park",
+    captureFormat: "webp",
+    industry: "Home furnishings & ecommerce",
+    challenge: "Help someone shopping for a rug decide whether it suits the room before committing to a size.",
+    services: [...commerceProjectServices],
+    summary: "The same rug can be the starting point for a whole room or the last piece in a nearly finished space. The store needs to work for both shoppers.",
+    result: "A customer can start with a room or a measurement and narrow the range to rugs that fit.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Give the rug a sense of scale",
+        "body": "We used room photography alongside product views. The surrounding furniture shows how much of the floor a rug covers and how its pattern reads at a distance."
+      },
+      {
+        "heading": "Build more than one way into the collection",
+        "body": "We connected room, size, style and material filters to the catalogue. A visitor who already has measurements can start with size, while a first-time visitor can browse rooms."
+      },
+      {
+        "heading": "Support the decision before checkout",
+        "body": "We used material and size language in search content and paired promotional creative with the corresponding rug collections. Shipping information sits near the shopping journey."
+      }
+    ],
+  },
+  {
+    slug: "sommet-recovery",
+    project: "Sommet Recovery",
+    domain: "www.sommetrecovery.com.au",
+    visualSlug: "sommet-recovery",
+    mobileVisualSlug: "sommet-recovery",
+    captureFormat: "webp",
+    industry: "Sports recovery & ecommerce",
+    challenge: "Show athletes how compression boots fit into a routine and help them choose a size online.",
+    services: [...commerceProjectServices],
+    summary: "Recovery equipment is hard to judge from a product photograph alone. Customers want to see how the boots fit, how the controls work and what happens if the fit is wrong.",
+    result: "Athletes can see the boots in use, review sizing and check the trial terms before ordering.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Show the boots in use",
+        "body": "We put the equipment on athletes in the opening photography. Full-leg coverage and the position of the controller are easier to understand in context."
+      },
+      {
+        "heading": "Turn specifications into buying decisions",
+        "body": "We grouped compression modes and chamber details with sizing and product options, keeping technical information accessible on a phone."
+      },
+      {
+        "heading": "Answer questions before the order",
+        "body": "We brought trial, warranty and Australian shipping details into the purchase path. Search and campaign copy use the same recovery-boot terminology as the product page."
+      }
+    ],
+  },
+  {
+    slug: "amny",
+    project: "amNewYork",
+    domain: "www.amny.com",
+    visualSlug: "amny",
+    mobileVisualSlug: "amny",
+    captureFormat: "webp",
+    captureHeights: {
+      "desktop": 693,
+      "mobile": 681
+    },
+    industry: "Local media",
+    challenge: "Give New Yorkers a quick way to find a borough story, follow a team or plan an evening out.",
+    services: [...websiteProjectServices],
+    summary: "A reader coming from a shared article has a different starting point from someone opening the front page on a commute. Both need a way to find the next relevant story.",
+    result: "A reader can move from a headline to local coverage, a digital edition or a newsletter subscription.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Make the lead story easy to scan",
+        "body": "We paired headlines with section labels, publication dates and photography so a reader can judge the subject and timing of a story at a glance."
+      },
+      {
+        "heading": "Adapt the front page to the commute",
+        "body": "We organized the desktop story grid into a vertical reading sequence on mobile. Boroughs, sports and things to do give readers routes beyond the lead headline."
+      },
+      {
+        "heading": "Give readers a reason to return",
+        "body": "We connected topical navigation with newsletter signup and the digital edition. Article headings and section links also give search visitors a way to follow ongoing coverage."
+      }
+    ],
+  },
+  {
+    slug: "quraan-teacher",
+    project: "Quraan Teacher",
+    domain: "quraanteacher.com",
+    visualSlug: "quraan-teacher",
+    mobileVisualSlug: "quraan-teacher",
+    captureFormat: "webp",
+    industry: "Online education",
+    challenge: "Help parents and adult learners choose a Quran course and arrange a first lesson.",
+    services: [...websiteProjectServices],
+    summary: "Someone learning the alphabet and someone refining recitation need different starting points. Families also want to understand how a live lesson works before signing up.",
+    result: "Learners can identify a suitable course, see how one-to-one teaching works and request a trial class.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Name the starting level",
+        "body": "We separated introductory Noorani Qaida lessons from reading, Tajweed and memorization. A short description beside each course helps a family choose by learning goal."
+      },
+      {
+        "heading": "Show what happens in class",
+        "body": "We explained the individual teaching format, lesson times and teacher feedback together. This puts the practical details of learning from home within reach on a phone."
+      },
+      {
+        "heading": "Make the first lesson easy to request",
+        "body": "We connected course information with trial-class booking and used topic-specific headings for families searching for a particular type of instruction."
+      }
+    ],
+  },
+  {
+    slug: "ks-motorsports",
+    project: "K’s Motorsports",
+    domain: "ksmotorsports.com",
+    industry: "Powersports retail",
+    challenge: "Help a Texas buyer tell the difference between a current model and a previous model year still available new.",
+    services: [...websiteProjectServices],
+    summary: "An off-road shopper may be comparing a side-by-side for work with an ATV for weekends. Condition and model year matter as much as the badge.",
+    result: "Shoppers can compare vehicle types and model years before discussing a specific unit with the dealership.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Separate the buying paths",
+        "body": "We distinguished new, non-current and pre-owned units so customers can see what the inventory labels mean before comparing prices."
+      },
+      {
+        "heading": "Keep vehicle types distinct",
+        "body": "We gave side-by-sides, ATVs and motorcycles their own browsing routes. A shopper can stay within a vehicle type while considering different manufacturers."
+      },
+      {
+        "heading": "Give the sales team a starting point",
+        "body": "We linked local search and vehicle navigation to stock details so a caller can ask the Humble team about a particular machine."
+      }
+    ],
+  },
+  {
+    slug: "republic-austin",
+    project: "Republic Powersports Austin",
+    domain: "www.republicpsaustin.com",
+    industry: "Powersports retail",
+    challenge: "Help Austin shoppers check availability before making a trip to the showroom.",
+    services: [...websiteProjectServices],
+    summary: "A manufacturer catalogue describes what exists. A dealership visitor also needs to know which units are available locally and who can answer a question about one.",
+    result: "Customers can check Austin inventory, explore finance options and get directions from the same dealership site.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Distinguish the showroom from inventory",
+        "body": "We separated the model showroom from new and pre-owned stock. Visitors can explore the range first or go directly to units on sale."
+      },
+      {
+        "heading": "Design around the first question",
+        "body": "We placed manufacturer and vehicle-type options together, giving shoppers who know a brand and shoppers who know a use case equally direct starting points."
+      },
+      {
+        "heading": "Connect research to the Austin team",
+        "body": "We grouped financing, trade-in and local contact options near inventory so a buyer can prepare a specific enquiry before a visit."
+      }
+    ],
+  },
+  {
+    slug: "sr-towing",
+    project: "S&R Towing",
+    domain: "srtow.com",
+    visualSlug: "sr-towing",
+    mobileVisualSlug: "sr-towing",
+    captureFormat: "webp",
+    industry: "Roadside assistance",
+    challenge: "Help a stranded driver make a call quickly and let someone looking for a towed car follow a different route.",
+    services: [...websiteProjectServices],
+    summary: "In an emergency a driver needs a phone number. A vehicle owner trying to locate a car needs a search tool. Treating both as general enquiries adds an unnecessary step.",
+    result: "The homepage offers a direct phone call for roadside help and a distinct vehicle lookup for stored cars.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Put the phone number first",
+        "body": "We placed a prominent call action next to the dealership-independent towing brand and repeated the number on mobile, where a motorist can tap it directly."
+      },
+      {
+        "heading": "Separate vehicle recovery from dispatch",
+        "body": "We gave the VIN and licence plate lookup its own navigation entry. Owners looking for an existing tow can start a search without navigating the full service catalogue."
+      },
+      {
+        "heading": "Explain the service area",
+        "body": "We connected the location and service pages with local search terms for San Diego and southern Riverside counties. A visitor can check coverage before calling."
+      }
+    ],
+  },
+  {
+    slug: "arlington-motorsports",
+    project: "Arlington Motorsports",
+    domain: "www.arlingtonmotorsports.com",
+    industry: "Powersports retail",
+    challenge: "Help customers find a vehicle in Arlington by the way they ride, even if they have yet to choose a manufacturer.",
+    services: [...websiteProjectServices],
+    summary: "A rider comparing street motorcycles has different questions from a family looking for a utility vehicle. A single long inventory list makes both searches harder.",
+    result: "Visitors can browse by vehicle type, check used stock or contact the appropriate Arlington department.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Start with the vehicle",
+        "body": "We used vehicle-type links to distinguish street bikes, off-road models and ATVs, then made manufacturer browsing available within the shopping journey."
+      },
+      {
+        "heading": "Keep used options close",
+        "body": "We connected new and pre-owned inventory so a buyer can compare alternatives within a budget without going back through the homepage."
+      },
+      {
+        "heading": "Carry the enquiry into the store",
+        "body": "We paired inventory details with local contact routes and kept parts and service accessible for customers returning after a purchase."
+      }
+    ],
+  },
+  {
+    slug: "harrisons-marine",
+    project: "Harrison’s Marine & RV",
+    domain: "www.harrisonsmarine.com",
+    industry: "Marine & RV",
+    challenge: "Help a family compare options for a weekend on the water and a longer trip by road.",
+    services: [...websiteProjectServices],
+    summary: "Boats and RVs share a showroom but involve different purchasing decisions. A boat buyer starts with water activities, while an RV shopper thinks about their travelling party and layout.",
+    result: "Shoppers can follow separate marine and RV paths while sharing a single point of contact for the Redding dealership.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Give boats and RVs separate entrances",
+        "body": "We organized the marine and RV ranges around distinct categories and manufacturer choices, keeping the two catalogues easy to recognize."
+      },
+      {
+        "heading": "Put comparison details near photographs",
+        "body": "We arranged listing information so visitors can review models and condition alongside photos and bring a specific question to the sales team."
+      },
+      {
+        "heading": "Support owners in Redding",
+        "body": "We connected local dealership information with parts and service routes. An existing owner can find support without going through the sales catalogue."
+      }
+    ],
+  },
+  {
+    slug: "precision-powersports",
+    project: "Precision Powersports Service",
+    domain: "precisionpowersportsservice.com",
+    visualSlug: "precision-powersports",
+    mobileVisualSlug: "precision-powersports",
+    captureFormat: "webp",
+    industry: "Motorcycle repair",
+    challenge: "Make it easy to request repairs when the vehicle itself cannot get to the shop.",
+    services: [...websiteProjectServices],
+    summary: "A rider with a motorcycle that will not start needs to know whether the shop services that model and how to get it there. The site addresses both questions early.",
+    result: "Riders can check the service offering, arrange transport and contact the shop by phone or text.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Lead with repair capability",
+        "body": "We paired workshop imagery with a description of the machines the Sunrise shop services. Visitors can check the scope of work before calling."
+      },
+      {
+        "heading": "Explain pickup and delivery",
+        "body": "We placed transport information alongside repairs so owners can plan how a non-running machine will reach the workshop."
+      },
+      {
+        "heading": "Build for calls and texts",
+        "body": "We kept direct contact actions accessible on small screens and connected local repair searches to the shop’s services and location."
+      }
+    ],
+  },
+  {
+    slug: "simply-ride",
+    project: "Simply Ride",
+    domain: "www.simplyrideusa.com",
+    industry: "Motorcycle dealership",
+    challenge: "Give remote buyers enough information to consider a motorcycle before visiting the showroom.",
+    services: [...websiteProjectServices],
+    summary: "A rider shopping from home needs more than a price. Detailed photographs, paperwork and delivery arrangements can determine whether a motorcycle is a realistic option.",
+    result: "A remote buyer can review bikes and understand how to progress an order from home.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Start with a specific bike",
+        "body": "We connected the inventory catalogue with detailed motorcycle photos so visitors can review the bike they want to discuss."
+      },
+      {
+        "heading": "Explain remote purchasing",
+        "body": "We broke the buy-from-home process into practical steps, covering the enquiry, paperwork and delivery conversation."
+      },
+      {
+        "heading": "Serve owners as well as buyers",
+        "body": "We gave riders looking to sell a motorcycle a separate route from those searching available stock. This helps the team identify the purpose of a request."
+      }
+    ],
+  },
+  {
+    slug: "hw-powersports",
+    project: "H&W Powersports & Marine",
+    domain: "hwpowersports.com",
+    industry: "Powersports & marine",
+    challenge: "Make a mixed showroom in Marshall, Texas, useful to boaters as well as off-road riders.",
+    services: [...websiteProjectServices],
+    summary: "A customer looking for time on the water should be able to narrow the catalogue without scanning every ATV. A ranch buyer needs the same control over utility vehicles.",
+    result: "Customers have one address for marine and vehicle inventory, with separate paths into each range.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Separate land and water",
+        "body": "We gave marine and powersports products distinct browsing paths under one dealership identity, with clear labels for boats and off-road vehicles."
+      },
+      {
+        "heading": "Give buyers control over long lists",
+        "body": "We organized inventory search and the number of results per page around comparison. A visitor can narrow the list and review a manageable group of units."
+      },
+      {
+        "heading": "Bridge the showroom and the workshop",
+        "body": "We brought Marshall location details, parts and service enquiries into the inventory journey so customers know where to take the next question."
+      }
+    ],
+  },
+  {
+    slug: "hanover-powersports",
+    project: "Hanover Powersports",
+    domain: "hanoverpowersports.com",
+    industry: "Powersports dealership",
+    challenge: "Help East Hanover riders distinguish current manufacturer models from machines they can see at the dealership.",
+    services: [...websiteProjectServices],
+    summary: "A product line can include more models than a showroom has in stock. The project focused on making that difference clear before a customer plans a trip.",
+    result: "Riders can move between model research, local stock and after-sales support from a single menu.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Distinguish available units from model research",
+        "body": "We paired a manufacturer showroom with a separate in-stock inventory route. A visitor exploring a model can switch to availability without losing sight of the dealer."
+      },
+      {
+        "heading": "Bring pre-owned choices into the comparison",
+        "body": "We made condition a visible starting point for customers considering a used machine. Listing details and contact actions sit together on mobile."
+      },
+      {
+        "heading": "Help local owners return for service",
+        "body": "We connected East Hanover search information with workshop and parts pages so owners can find help without starting another vehicle search."
+      }
+    ],
+  },
+  {
+    slug: "americas-madison",
+    project: "America’s Motor Sports Madison",
+    domain: "www.americasmotorsportsmadison.com",
+    industry: "Powersports dealership",
+    challenge: "Keep Madison inventory distinct when nearby stores carry similar brands and models.",
+    services: [...websiteProjectServices],
+    summary: "A shopper can find the right watercraft online and still end up calling the wrong branch. Our work focused on preserving the store context as people browse.",
+    result: "Shoppers can identify the Madison store, inspect a listing and contact the relevant location.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Make Madison visible on entry",
+        "body": "We placed dealership identification and contact information near the inventory navigation so a shared listing has a recognizable local home."
+      },
+      {
+        "heading": "Keep model details connected to the store",
+        "body": "We grouped model year, make and vehicle type with the enquiry path. A customer comparing a Sea-Doo with another model can bring those details to the sales team."
+      },
+      {
+        "heading": "Offer a deliberate location switch",
+        "body": "We kept other branches accessible through a location choice, while local inventory and contact links point shoppers back to Madison."
+      }
+    ],
+  },
+  {
+    slug: "columbia-powersports",
+    project: "Columbia Powersports Supercenter",
+    domain: "www.columbiatnpowersports.com",
+    industry: "Powersports retail",
+    challenge: "Give a price-conscious buyer a direct route into pre-owned vehicles in Columbia, Tennessee.",
+    services: [...websiteProjectServices],
+    summary: "Someone shopping used inventory may care more about condition, budget and immediate availability than the current manufacturer range.",
+    result: "A used-vehicle search leads to local listings and a direct route to the Columbia sales team.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Start with stock condition",
+        "body": "We separated pre-owned inventory from new models and made it a direct choice from the dealership navigation."
+      },
+      {
+        "heading": "Build a useful comparison list",
+        "body": "We organized listings around vehicle type, manufacturer and model year so customers can evaluate options within the same category on smaller screens."
+      },
+      {
+        "heading": "Make the next conversation specific",
+        "body": "We placed enquiry options close to vehicle details and connected the Columbia location to directions and phone contact. Buyers can ask about the unit they just reviewed."
+      }
+    ],
+  },
+  {
+    slug: "dfw-honda",
+    project: "DFW Honda",
+    domain: "www.dfwhonda.com",
+    industry: "Honda dealership",
+    challenge: "Help customers recognize which Honda product or department fits their needs before driving to Grapevine.",
+    services: [...websiteProjectServices],
+    summary: "The Honda name covers motorcycles, utility vehicles and equipment. New buyers need selection help while current owners are often looking for a specific part or service.",
+    result: "Customers can browse Honda categories or go directly to the Grapevine team for parts and service.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Use the product as the entry point",
+        "body": "We separated recreational machines and practical equipment in the product navigation, keeping the familiar Honda identity across the range."
+      },
+      {
+        "heading": "Support a return visit",
+        "body": "We built direct paths to workshop and parts information alongside inventory. Owners can move straight to maintenance without retracing the purchase process."
+      },
+      {
+        "heading": "Connect Dallas–Fort Worth searches to Grapevine",
+        "body": "We paired local dealership information with product and department pages so visitors can check where to call and how to visit."
+      }
+    ],
+  },
+  {
+    slug: "hyr-motorsports",
+    project: "HYR Motorsports",
+    domain: "www.hyredlands.com",
+    industry: "Powersports retail",
+    challenge: "Make an unusually broad catalogue manageable for customers looking for anything from a scooter to an outboard.",
+    services: [...websiteProjectServices],
+    summary: "A customer comparing Yamaha equipment and a rider looking for a particular used motorcycle come to the Redlands dealership with different search habits.",
+    result: "Visitors can narrow a broad equipment catalogue by type or brand and check the dealership’s available units.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Create two catalogue entrances",
+        "body": "We organized the range by manufacturer and by equipment type. Visitors can start with a preferred brand or an activity such as riding off-road."
+      },
+      {
+        "heading": "Distinguish in-stock products",
+        "body": "We separated the model showroom from available vehicles and made pre-owned listings a clear alternative on a phone."
+      },
+      {
+        "heading": "Connect owners to the right counter",
+        "body": "We tied parts, workshop details and dealership contact information to the same local navigation used by buyers in Redlands."
+      }
+    ],
+  },
+  {
+    slug: "texas-motor-sports",
+    project: "Texas Motor Sports",
+    domain: "www.texasmotorsports.com",
+    industry: "Powersports dealership",
+    challenge: "Help Central Texas riders compare machines and find rider training through the same dealership.",
+    services: [...websiteProjectServices],
+    summary: "Someone new to motorcycling may need a course before deciding which bike to buy. An experienced rider may already know the make and model they want.",
+    result: "A rider can explore training, compare stock and contact the Harker Heights dealership from the same site.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Give new riders a starting point",
+        "body": "We gave motorcycle courses a visible place alongside inventory and financing so visitors can explore training before choosing a vehicle."
+      },
+      {
+        "heading": "Make brand comparison practical",
+        "body": "We organized Yamaha, Kawasaki and CFMOTO browsing with separate paths into used stock. The layout keeps vehicle search accessible on a compact screen."
+      },
+      {
+        "heading": "Tie the experience to Harker Heights",
+        "body": "We brought the address, hours and phone route into the shopping experience so a customer can coordinate a course or showroom visit."
+      }
+    ],
+  },
+  {
+    slug: "fms-cycles",
+    project: "Fredericksburg Motor Sports",
+    domain: "www.fmscycles.com",
+    industry: "Powersports & marine",
+    challenge: "Help Virginia shoppers find a boat or an off-road vehicle without searching through unrelated listings.",
+    services: [...websiteProjectServices],
+    summary: "Watercraft shoppers and trail riders share a dealership but rarely use the same terms to describe what they need. The project gave those audiences distinct routes.",
+    result: "Boaters and riders can browse separate ranges and reach the same local dealership for financing or maintenance.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Make the category choice visual",
+        "body": "We organized vehicle and marine photography around clearly named departments. Buyers can recognize their category before choosing a manufacturer."
+      },
+      {
+        "heading": "Keep condition in the selection process",
+        "body": "We developed separate entrances for new and pre-owned units, with model information and enquiry options on the detail page."
+      },
+      {
+        "heading": "Support the ownership cycle",
+        "body": "We connected financing with the shopping path and made parts and service accessible to returning owners looking for help in Fredericksburg."
+      }
+    ],
+  },
+  {
+    slug: "guys-outdoor",
+    project: "Guy’s Outdoor",
+    domain: "www.guysoutdoor.com",
+    industry: "Outdoor equipment & marine",
+    challenge: "Help Lewiston customers find equipment for the season across a showroom that sells boats, snowmobiles and lawn equipment.",
+    services: [...websiteProjectServices],
+    summary: "The customer shopping for a mower in spring may return for a snowmobile months later. Brand navigation alone asks that customer to know too much before browsing.",
+    result: "A customer can start with a seasonal need, review equipment and arrange a visit to the dealership.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Group equipment by use",
+        "body": "We organized outdoor equipment around recognizable product types, using the showroom photography to distinguish marine products from land vehicles and lawn care."
+      },
+      {
+        "heading": "Make seasonal changes easy to follow",
+        "body": "We separated current inventory from broader model browsing. Visitors can see what the dealership has on hand before asking about a seasonal purchase."
+      },
+      {
+        "heading": "Keep the visit practical",
+        "body": "We grouped directions, business hours and phone contact with financing and service options, giving local visitors a way to plan the trip to Lewiston."
+      }
+    ],
+  },
+  {
+    slug: "mccoy-motorsports",
+    project: "McCoy Motorsports",
+    domain: "www.tobefast.com",
+    visualSlug: "mccoy-motorsports",
+    mobileVisualSlug: "mccoy-motorsports",
+    captureFormat: "webp",
+    industry: "Powersports retail",
+    challenge: "Help riders shopping at ToBeFast recognize the McCoy dealership and reach the right vehicle category.",
+    services: [...websiteProjectServices],
+    summary: "The store uses a different web address from its trading name. Visitors arriving through a shared link need to recognize the business and understand what it carries.",
+    result: "Visitors can recognize the Pikeville dealership, browse its vehicles and find a route to parts or repair.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Make the store identity obvious",
+        "body": "We brought the McCoy Motorsports name, Kentucky location and showroom photography together near the top of the page. Brand choices lead directly into the range."
+      },
+      {
+        "heading": "Separate riding destinations",
+        "body": "We used distinct routes for off-road vehicles, personal watercraft and other equipment, with new and pre-owned choices close to the opening navigation."
+      },
+      {
+        "heading": "Keep service visible after the sale",
+        "body": "We surfaced service and parts links alongside the shopping controls so a returning Can-Am or Sea-Doo owner has a direct way to reach the workshop."
+      }
+    ],
+  },
+  {
+    slug: "woods-cycle-country",
+    project: "Woods Cycle Country",
+    domain: "www.woodscyclecountry.com",
+    industry: "Powersports dealership",
+    challenge: "Help a shopper compare vehicles from several manufacturers before visiting the New Braunfels showroom.",
+    services: [...websiteProjectServices],
+    summary: "Customers may have settled on a side-by-side without deciding which make to buy. The dealership needs a way to present competing models alongside one another.",
+    result: "Customers can compare brands within a vehicle category and follow up with a local sales or service enquiry.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Let vehicle type guide the first click",
+        "body": "We grouped motorcycles, side-by-sides and other categories by type so shoppers can start with their riding plans and compare manufacturers later."
+      },
+      {
+        "heading": "Distinguish browsing from availability",
+        "body": "We linked manufacturer information to inventory search and separated new and used units. A shopper can move from a broad category to a machine worth discussing."
+      },
+      {
+        "heading": "Make the showroom easy to reach",
+        "body": "We connected location details, sales enquiries and workshop information with local search content for New Braunfels."
+      }
+    ],
+  },
+  {
+    slug: "horn-rapids-rv",
+    project: "Horn Rapids RV",
+    domain: "www.hornrapidsrv.com",
+    visualSlug: "horn-rapids-rv",
+    mobileVisualSlug: "horn-rapids-rv",
+    captureFormat: "webp",
+    industry: "RV retail",
+    challenge: "Help families narrow a long RV list to floorplans that work with their sleeping needs and tow vehicle.",
+    services: [...websiteProjectServices],
+    summary: "A family may know they need bunks and a manageable tow weight without knowing the model name. The shopping experience starts with practical constraints.",
+    result: "Families can narrow the range using practical towing and living requirements before contacting the showroom.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Lead with the trip",
+        "body": "We paired an outdoor hero with a search prompt that invites shoppers to describe their ideal RV. Example requests show how to start with a sleeping arrangement or a weight limit."
+      },
+      {
+        "heading": "Offer structured shopping choices",
+        "body": "We gave RV type, floorplan, length, weight and payment their own links. The mobile version puts those choices in a vertical list that is easy to scan."
+      },
+      {
+        "heading": "Connect comparison to a visit",
+        "body": "We kept maps, opening hours and financing close to inventory so a family can plan a visit once they have a shortlist."
+      }
+    ],
+  },
+  {
+    slug: "republic-new-braunfels",
+    project: "Republic Powersports New Braunfels",
+    domain: "www.republicpsnewbraunfels.com",
+    industry: "Powersports dealership",
+    challenge: "Help shoppers assess the cost of a trade-in and a replacement vehicle in one visit.",
+    services: [...websiteProjectServices],
+    summary: "A customer changing vehicles wants to compare the advertised price with the value of their current machine. Both pieces of information influence the enquiry.",
+    result: "Shoppers can check available machines, consider a trade-in and reach the New Braunfels location.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Put trade-in beside available stock",
+        "body": "We placed the trade-in route near inventory rather than burying it in general dealer information. Owners can find the valuation option as soon as they start comparing units."
+      },
+      {
+        "heading": "Make prices and categories useful together",
+        "body": "We grouped inventory by vehicle type, with price filtering for shoppers working within a budget. Each detail page gives the sales conversation a specific model."
+      },
+      {
+        "heading": "Route ownership questions locally",
+        "body": "We highlighted parts and service alongside New Braunfels contact information so existing owners can reach the right department independently of the sales path."
+      }
+    ],
+  },
+  {
+    slug: "americas-nashville",
+    project: "America’s Motor Sports Nashville",
+    domain: "www.americasmotorsportsnashville.com",
+    industry: "Powersports dealership",
+    challenge: "Help Nashville riders find the right store and vehicle across a group of related dealerships.",
+    services: [...websiteProjectServices],
+    summary: "A customer researching a brand can easily land on another location’s inventory. The Nashville site needs to make the current dealership clear while keeping other stores within reach.",
+    result: "Riders can compare stock at the Nashville location and switch dealerships deliberately when they need another branch.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Anchor the showroom in Nashville",
+        "body": "We grouped local store identification with brand navigation to give riders a clear sense of which showroom they are browsing."
+      },
+      {
+        "heading": "Make a model easy to follow up on",
+        "body": "We connected vehicle categories with inventory listings and finance information. A shopper can review a machine and continue to an enquiry with the model in mind."
+      },
+      {
+        "heading": "Separate branch changes from service requests",
+        "body": "We placed the other dealership locations in a dedicated menu and kept service contact information available to Nashville owners."
+      }
+    ],
+  },
+  {
+    slug: "mid-tenn-powersports",
+    project: "Mid Tenn Powersports",
+    domain: "www.midtennpowersports.com",
+    industry: "Powersports dealership",
+    challenge: "Make a multi-brand showroom easy to search from a phone in Lebanon, Tennessee.",
+    services: [...websiteProjectServices],
+    summary: "Some shoppers start with a specific manufacturer. Others want to compare all available side-by-sides or look for a pre-owned machine within budget.",
+    result: "The Lebanon showroom offers a choice of model, make or inventory search together with financing and ownership support.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Give shoppers a brand or model route",
+        "body": "We offered separate entry points for make and model so visitors can start with the information they already have."
+      },
+      {
+        "heading": "Bring the full inventory into view",
+        "body": "We organized current stock and pre-owned choices alongside search and financing. A shopper can move from the full list to a more specific enquiry."
+      },
+      {
+        "heading": "Make local follow-up practical",
+        "body": "We grouped the dealership’s location and contact information with parts and service options, giving owners a reason to return after buying."
+      }
+    ],
+  },
+  {
+    slug: "rosenau-powersports",
+    project: "Rosenau Powersports",
+    domain: "www.rosenaupowersports.net",
+    industry: "Powersports parts & retail",
+    challenge: "Help riders find a replacement part for the machine they already own while keeping vehicle shopping accessible.",
+    services: [...websiteProjectServices],
+    summary: "A service customer may know the exact year and model of an ATV but have little reason to browse new inventory. Parts lookup needs a prominent place of its own.",
+    result: "Owners can find parts and workshop information while prospective buyers browse inventory in a separate section.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Design for the returning owner",
+        "body": "We gave the parts finder and riding accessories distinct navigation alongside inventory. A rider can look for a component without entering the vehicle sales funnel."
+      },
+      {
+        "heading": "Connect parts and service",
+        "body": "We organized the path from equipment identification to workshop contact so an owner can discuss fitment and installation with the dealership."
+      },
+      {
+        "heading": "Support Dearborn Heights searches",
+        "body": "We structured local information around the parts desk, vehicle sales and service department, helping visitors identify the right destination before a visit."
+      }
+    ],
+  },
+  {
+    slug: "water-world-medford",
+    project: "Water World Medford",
+    domain: "www.waterworldmedford.com",
+    industry: "Marine & powersports",
+    challenge: "Help Southern Oregon buyers compare machines for the water and the trail from the same dealership.",
+    services: [...websiteProjectServices],
+    summary: "A customer looking for personal watercraft is unlikely to use the same search terms as a shopper comparing Can-Am side-by-sides. Each needs a clear place to begin.",
+    result: "Shoppers can research a particular machine and contact the Medford team with its details at hand.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Separate marine and trail interests",
+        "body": "We grouped product categories by vehicle type so a shopper can head straight to watercraft or explore land-based machines."
+      },
+      {
+        "heading": "Bring model details into the enquiry",
+        "body": "We connected model-specific inventory with the dealer contact path. A buyer can reference the exact configuration and year they are asking about."
+      },
+      {
+        "heading": "Keep local support within reach",
+        "body": "We paired Medford location details with service and parts information so customers can return for ownership support when the season changes."
+      }
+    ],
+  },
+  {
+    slug: "woods-indian",
+    project: "Woods Indian Motorcycle",
+    domain: "www.woodsindianmotorcycle.com",
+    industry: "Motorcycle dealership",
+    challenge: "Help Indian Motorcycle riders compare bikes and arrange service at the New Braunfels dealership.",
+    services: [...websiteProjectServices],
+    summary: "A brand-specific dealership serves riders shopping for their first Indian and owners who already know the motorcycle they need serviced. Both routes should be clear at the outset.",
+    result: "Riders can search Indian Motorcycle inventory and reach the New Braunfels sales or service team directly.",
+    status: "placeholder",
+    story: [
+      {
+        "heading": "Let riders begin with a motorcycle",
+        "body": "We used a focused inventory search and model-led navigation so the brand range is easy to browse without navigating unrelated equipment."
+      },
+      {
+        "heading": "Make workshop access independent",
+        "body": "We placed service and parts options alongside shopping. Owners can find a service contact from a phone without opening a vehicle listing."
+      },
+      {
+        "heading": "Make the dealership easy to visit",
+        "body": "We connected New Braunfels location details and direct phone access to the inventory journey, giving riders a clear way to check availability before travelling."
+      }
+    ],
+  },
 ];
 
 export function validateCaseStudy(item:CaseStudy){
