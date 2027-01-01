@@ -2,11 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const sites = [
-  ['team-ecc','https://www.teamecc.com/'],
   ['fleurs-martello','https://fleursmartello.ca/'],
-  ['robinson-powersports','https://www.robinsonpowersports.com/'],
-  ['implementation-engineers','https://www.implementation.com/'],
-  ['republic-powersports','https://www.republicpssanantonio.com/'],
 ];
 const root = path.resolve('public/project-shots');
 for (const mode of ['desktop','mobile']) await fs.mkdir(path.join(root, mode), {recursive:true});

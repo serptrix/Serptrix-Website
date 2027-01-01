@@ -6,7 +6,6 @@ import type { CaseStudy } from "@/content/site-data";
 
 const options = [
   "All",
-  "Powersports",
   "Marine & RV",
   "Healthcare",
   "Ecommerce",
@@ -18,12 +17,11 @@ const options = [
 
 function matchesFilter(item: CaseStudy, filter: (typeof options)[number]) {
   if (filter === "All") return true;
-  if (filter === "Powersports") return /powersports|motorcycle/i.test(item.industry);
   if (filter === "Marine & RV") return /marine|RV retail/i.test(item.industry);
   if (filter === "Healthcare") return /hospital|clinic|specialist practice/i.test(item.industry);
-  if (filter === "Professional Services") return /consulting|repair|roadside/i.test(item.industry);
+  if (filter === "Professional Services") return /roadside/i.test(item.industry);
   if (filter === "Ecommerce") return /ecommerce/i.test(item.industry);
-  if (filter === "Automotive") return /dealership|repair|roadside|retail|powersports/i.test(item.industry);
+  if (filter === "Automotive") return /roadside|RV/i.test(item.industry);
   if (filter === "Education & Media") return /education|media/i.test(item.industry);
   if (filter === "Paid Social") {
     return item.services.some((service) =>

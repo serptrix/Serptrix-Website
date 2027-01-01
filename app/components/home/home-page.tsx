@@ -58,7 +58,7 @@ const clientLogoSection = (projects: HomeProject[]) => `
 <section class="client-logo-section" aria-label="Clients and credentials">
   <div class="w">
     <div class="client-logo-heading">
-      <div><p class="k">Clients and credentials</p><h2>Client case studies</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, dealerships, publishing and professional services.</p></div>
+      <div><p class="k">Clients and credentials</p><h2>Client case studies</h2><p>Website design, development, optimization, SEO and ecommerce marketing across retail, healthcare, marine and RV, publishing and professional services.</p></div>
       <div class="client-logo-controls" aria-label="Carousel controls">
         <button type="button" data-client-logo-prev aria-label="Show previous client logos">←</button>
         <button type="button" data-client-logo-next aria-label="Show next client logos">→</button>

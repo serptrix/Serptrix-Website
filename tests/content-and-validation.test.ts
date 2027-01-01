@@ -33,16 +33,16 @@ test("service page registry is complete and internally consistent", () => {
 });
 
 test("all exported case studies pass the publication gate", () => {
-  assert.equal(caseStudies.length, 9);
+  assert.equal(caseStudies.length, 13);
   for (const study of caseStudies) assert.equal(validateCaseStudy(study), study);
-  assert.equal(new Set(caseStudies.map((study) => study.domain)).size, 9);
+  assert.equal(new Set(caseStudies.map((study) => study.domain)).size, 13);
 });
 
 test("case-study screenshot references resolve to captured assets", () => {
   const publicDir = path.resolve(process.cwd(), "public");
   for (const study of caseStudies) {
-    if (study.visualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "desktop", `${study.visualSlug}.png`)));
-    if (study.mobileVisualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "mobile", `${study.mobileVisualSlug}.png`)));
+    if (study.visualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "desktop", `${study.visualSlug}.${study.captureFormat ?? "png"}`)));
+    if (study.mobileVisualSlug) assert.ok(fs.existsSync(path.join(publicDir, "project-shots", "mobile", `${study.mobileVisualSlug}.${study.captureFormat ?? "png"}`)));
   }
 });
 
